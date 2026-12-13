@@ -381,11 +381,11 @@ AI“Story”“VOICE” <strong>AKB48“So long !”</strong> Every Little Thin
 </tr>
 <tr>
 <td>130618</td>
-<td colspan="3">加藤ミリヤ“EMOTION” きゃりーぱみゅぱみゅ“インベーダーインベーダー”“にんじゃりばんばん” 东方神起“OCEAN” ナオト・インティライミ“恋する季节” 福原遥“なめこのうた” RAM WIRE“歩み” | <a href="http://www.bilibili.com/video/av12106477/">http://www.bilibili.com/video/av12106477/</a> | 生肉 |</td>
+<td>加藤ミリヤ“EMOTION” きゃりーぱみゅぱみゅ“インベーダーインベーダー”“にんじゃりばんばん” 东方神起“OCEAN” ナオト・インティライミ“恋する季节” 福原遥“なめこのうた” RAM WIRE“歩み”</td><td><a href="http://www.bilibili.com/video/av12106477/">http://www.bilibili.com/video/av12106477/</a></td><td>生肉</td>
 </tr>
 <tr>
 <td>130702</td>
-<td colspan="3">“May J.×AKB48 夏うたメドレー | <a href="http://www.bilibili.com/video/av11896518/">http://www.bilibili.com/video/av11896518/</a> | 生肉 |</td>
+<td>“May J.×AKB48 夏うたメドレー</td><td><a href="http://www.bilibili.com/video/av11896518/">http://www.bilibili.com/video/av11896518/</a></td><td>生肉</td>
 </tr>
 <tr>
 <td>130709</td>

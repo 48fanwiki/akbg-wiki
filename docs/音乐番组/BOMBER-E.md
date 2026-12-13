@@ -35,7 +35,7 @@
 <tr>
 <td>081014</td>
 <td>SKE48</td>
-<td colspan="3">“PARTYが始まるよ” | <a href="http://www.bilibili.com/video/av5492936/">http://www.bilibili.com/video/av5492936/</a> | |</td>
+<td>“PARTYが始まるよ”</td><td><a href="http://www.bilibili.com/video/av5492936/">http://www.bilibili.com/video/av5492936/</a></td><td></td>
 </tr>
 <tr>
 <td>100504</td>
@@ -75,7 +75,7 @@
 <tr>
 <td>160726</td>
 <td>樋口日奈</td>
-<td colspan="3">“享受夏天！”女子会 | <a href="http://www.bilibili.com/video/av5699317/">http://www.bilibili.com/video/av5699317/</a> | |</td>
+<td>“享受夏天！”女子会</td><td><a href="http://www.bilibili.com/video/av5699317/">http://www.bilibili.com/video/av5699317/</a></td><td></td>
 </tr>
 <tr>
 <td>161109</td>

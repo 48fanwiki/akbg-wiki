@@ -264,7 +264,7 @@
 <tr>
 <td>160628</td>
 <td>Team BII</td>
-<td colspan="3">“逆上がり”公演 | <a href="https://www.bilibili.com/video/BV1GK411K7EV/">https://www.bilibili.com/video/BV1GK411K7EV/</a> | 5期生初披露cut |</td>
+<td>“逆上がり”公演</td><td><a href="https://www.bilibili.com/video/BV1GK411K7EV/">https://www.bilibili.com/video/BV1GK411K7EV/</a></td><td>5期生初披露cut</td>
 </tr>
 <tr>
 <td>170418</td>

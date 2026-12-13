@@ -857,7 +857,7 @@
 <tr>
 <td>200125</td>
 <td>山本彩</td>
-<td colspan="3">毕业后首次登场 演唱1单“イチリンソウ” | | |</td>
+<td>毕业后首次登场 演唱1单“イチリンソウ”</td><td></td><td></td>
 </tr>
 <tr>
 <td>200228</td>
@@ -890,12 +890,12 @@
 <tr>
 <td>200417</td>
 <td>AKB48</td>
-<td colspan="3">“樱花歌曲历史”30年特辑（1990-2020） | | |</td>
+<td>“樱花歌曲历史”30年特辑（1990-2020）</td><td></td><td></td>
 </tr>
 <tr>
 <td>200424</td>
 <td>AKB48 乃木坂46 榉坂46 日向坂46</td>
-<td colspan="3">女偶像“令人心动曲”排行榜Best5 | | |</td>
+<td>女偶像“令人心动曲”排行榜Best5</td><td></td><td></td>
 </tr>
 <tr>
 <td>200501</td>
@@ -907,7 +907,7 @@
 <tr>
 <td rowspan="4">200724</td>
 <td rowspan="4">乃木坂46</td>
-<td colspan="3">Talk +“Route 246” | | |</td>
+<td>Talk +“Route 246”</td><td></td><td></td>
 </tr>
 <tr>
 <td>直前访问</td>

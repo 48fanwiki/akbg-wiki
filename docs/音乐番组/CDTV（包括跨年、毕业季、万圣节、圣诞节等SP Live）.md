@@ -842,7 +842,7 @@
 <tr>
 <td>181208</td>
 <td>SKE48</td>
-<td colspan="3">“stand by you”+Talk | | |</td>
+<td>“stand by you”+Talk</td><td></td><td></td>
 </tr>
 <tr>
 <td>190224</td>
@@ -951,7 +951,7 @@
 <tr>
 <td>200318</td>
 <td>AKB48</td>
-<td colspan="3">神回！“最强画伯”决定 | <a href="http://www.bilibili.com/video/BV1KK4y1k7yX/">http://www.bilibili.com/video/BV1KK4y1k7yX/</a> | |</td>
+<td>神回！“最强画伯”决定</td><td><a href="http://www.bilibili.com/video/BV1KK4y1k7yX/">http://www.bilibili.com/video/BV1KK4y1k7yX/</a></td><td></td>
 </tr>
 <tr>
 <td>200322</td>
@@ -1262,7 +1262,7 @@
 <tr>
 <td>220228</td>
 <td>AKB48 乃木坂46</td>
-<td colspan="3">5000人票选出“毕业歌曲前30名” | <a href="http://www.bilibili.com/video/BV1WL4y137Ka/">http://www.bilibili.com/video/BV1WL4y137Ka/</a> | |</td>
+<td>5000人票选出“毕业歌曲前30名”</td><td><a href="http://www.bilibili.com/video/BV1WL4y137Ka/">http://www.bilibili.com/video/BV1WL4y137Ka/</a></td><td></td>
 </tr>
 <tr>
 <td rowspan="3">220328</td>
@@ -1459,7 +1459,7 @@
 </tr>
 <tr>
 <td>指原莉乃</td>
-<td colspan="3">=LOVE‘ナツマトぺ’ | <a href="http://www.bilibili.com/video/BV1aN4y1X74R/">http://www.bilibili.com/video/BV1aN4y1X74R/</a> | |</td>
+<td>=LOVE‘ナツマトぺ’</td><td><a href="http://www.bilibili.com/video/BV1aN4y1X74R/">http://www.bilibili.com/video/BV1aN4y1X74R/</a></td><td></td>
 </tr>
 <tr>
 <td rowspan="2">231009</td>
