@@ -1,0 +1,9 @@
+[project]
+name = "akbg-wiki"
+version = "0.1.0"
+description = "AKB48 Group 历史资料归档维基 (MkDocs static site)"
+requires-python = ">=3.10"
+dependencies = [
+    "mkdocs>=1.6,<2.0",
+    "mkdocs-material>=9.5,<10.0",
+]

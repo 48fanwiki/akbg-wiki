@@ -8,6 +8,7 @@ __pycache__/
 *$py.class
 .venv/
 venv/
+uv.lock
 
 # Node / Pagefind cache
 node_modules/
