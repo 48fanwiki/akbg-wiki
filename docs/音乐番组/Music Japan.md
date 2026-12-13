@@ -450,7 +450,7 @@ MUSIC JAPAN是NHK放送的音乐节目，简称为MJ，自2007年3月16日-2016�
 | 150301 | AKB48 | Green FLash +Talk | http://www.bilibili.com/video/av2068161/ |  |
 | 150308 | AKB48 | 鞋和伞的故事+Talk | http://www.bilibili.com/video/av2095996/ |  |
 | 150405 | SKE48 NMB48 乃木坂46 | MJ偶像祭 开衣难波乃团和℃-ute以及Fairies的共演 | http://www.bilibili.com/video/av2200215/ |  |
-| 150419 | HKT48 | “12秒” Talk+Live ht | tp://www.bilibili.com/video/av2241424/ |  |
+| 150419 | HKT48 | “12秒” Talk+Live | http://www.bilibili.com/video/av2241424/ |  |
 | 150517 | AKB48 | 仆たちは戦わない talk+MC | http://www.bilibili.com/video/av2347729/ |  |
 | 150706 | 板野友美 | Gimme Gimme Luv | http://www.bilibili.com/video/av2583321/ |  |
 | 150719 | NMB48 | 榴莲少年 + Talk | http://www.bilibili.com/video/av2608408/ |  |

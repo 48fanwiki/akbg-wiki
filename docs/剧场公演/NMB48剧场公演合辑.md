@@ -6,54 +6,54 @@
 
 | 日期 | 队伍 | 公演 | 地址 | 备注 |
 |:---|:---|:---|:---|:---|
-| 2011 | Team N | “谁かのために”公演DVD ht | tp://www.bilibili.com/video/bv1Hy4y1G7zA?p=4 |  |
-| 2012 | Team N | “青春ガールズ”公演DVD ht | tp://www.bilibili.com/video/bv1Hy4y1G7zA?p=5 |  |
+| 2011 | Team N | “谁かのために”公演DVD | http://www.bilibili.com/video/bv1Hy4y1G7zA?p=4 |  |
+| 2012 | Team N | “青春ガールズ”公演DVD | http://www.bilibili.com/video/bv1Hy4y1G7zA?p=5 |  |
 | 120502 | 2期生 | “PARTYが始まるよ”千秋楽 |  |  |
-| 121105 | Team N | “谁かのために”初配信 ht | tp://www.bilibili.com/video/BV14f4y1x7hD?p=3 |  |
+| 121105 | Team N | “谁かのために”初配信 | http://www.bilibili.com/video/BV14f4y1x7hD?p=3 |  |
 | 121108 | Team M | “アイドルの夜明け”山本瞳生诞祭 |  |  |
-| 121113 | Team N | “谁かのために”HA初披露 ht | tp://www.bilibili.com/video/BV14f4y1x7hD?p=4 |  |
+| 121113 | Team N | “谁かのために”HA初披露 | http://www.bilibili.com/video/BV14f4y1x7hD?p=4 |  |
 | 121207 | Team M | “アイドルの夜明け”谷川爱梨生诞祭 |  |  |
 | 121219 | Team N | 横山由依兼任初日公演 | http://www.bilibili.com/video/BV14f4y1x7hD?p=5 |  |
-| 130227 | Team N | “谁かのために”近藤里奈生诞祭 ht | tp://www.bilibili.com/video/BV1cR4y1W7b1?p=5 |  |
+| 130227 | Team N | “谁かのために”近藤里奈生诞祭 | http://www.bilibili.com/video/BV1cR4y1W7b1?p=5 |  |
 | 130311 | NMB48 | 东日本大震灾复兴支援特别公演 |  |  |
 | 130312 | Team M | “アイドルの夜明け”矢仓枫子生诞祭 |  |  |
 | 130327 | Team N | “谁かのために”福本爱菜生诞祭 |  |  |
 | 130331 | 研究生 | “青春ガールズ” 古贺成美 生诞祭 |  |  |
-| 130411 | Team N | “谁かのために”公演 小笠原茉由生诞祭 ht | tp://www.bilibili.com/video/BV14f4y1x7hD?p=6 |  |
-| 130506 | Team N | “谁かのために”公演 山田菜々生诞祭 ht | tp://www.bilibili.com/video/BV14f4y1x7hD?p=7 |  |
+| 130411 | Team N | “谁かのために”公演 小笠原茉由生诞祭 | http://www.bilibili.com/video/BV14f4y1x7hD?p=6 |  |
+| 130506 | Team N | “谁かのために”公演 山田菜々生诞祭 | http://www.bilibili.com/video/BV14f4y1x7hD?p=7 |  |
 | 130520 | NMB48 | 山田菜菜X横山由依最终送别公演 | http://www.bilibili.com/video/BV14f4y1x7hD?p=8 |  |
 | 130622 | Team N | 岸野里香 生诞祭 | http://www.bilibili.com/video/BV14f4y1x7hD?p=9 |  |
 | 130625 | Team N | 木下春奈 生诞祭 | http://www.bilibili.com/video/BV14f4y1x7hD?p=10 |  |
-| 130701 | Team N | “谁かのために”山本彩生诞祭 ht | tp://www.bilibili.com/video/BV1464y1D7z9?p=7 |  |
-| 130722 | Team N | “谁かのために”福本爱菜卒业 ht | tp://www.bilibili.com/video/BV14f4y1x7hD?p=11 |  |
+| 130701 | Team N | “谁かのために”山本彩生诞祭 | http://www.bilibili.com/video/BV1464y1D7z9?p=7 |  |
+| 130722 | Team N | “谁かのために”福本爱菜卒业 | http://www.bilibili.com/video/BV14f4y1x7hD?p=11 |  |
 | 130830 | Team N | “谁かのために”公演 吉田朱里生诞祭 |  |  |
 | 130831 | 研究生 | “青春ガールズ”渋谷凪咲 生诞祭 |  |  |
-| 130930 | Team N | “谁かのために”公演 渡辺美优纪生诞祭 ht | tp://www.bilibili.com/video/BV1Tp4y1a7ja?p=6 |  |
+| 130930 | Team N | “谁かのために”公演 渡辺美优纪生诞祭 | http://www.bilibili.com/video/BV1Tp4y1a7ja?p=6 |  |
 | 131022 | Team M | “アイドルの夜明け”公演 与仪凯拉生诞祭 |  |  |
 | 131101 | Team BII | “ただいま 恋爱中”初日 |  |  |
-| 131119 | Team N | 首场原创公演“ここにだって天使はいる”初日 ht | tp://www.bilibili.com/video/BV1Vy4y1y7bZ?p=2 |  |
-| 131130 | Team N | “ここにだって天使はいる”公演 白间美瑠 生诞祭 ht | tp://www.bilibili.com/video/BV1cR4y1W7b1?p=3 |  |
+| 131119 | Team N | 首场原创公演“ここにだって天使はいる”初日 | http://www.bilibili.com/video/BV1Vy4y1y7bZ?p=2 |  |
+| 131130 | Team N | “ここにだって天使はいる”公演 白间美瑠 生诞祭 | http://www.bilibili.com/video/BV1cR4y1W7b1?p=3 |  |
 | 131207 | Team BII | 2nd“ただいま 恋爱中”公演 薮下柊生诞祭 |  |  |
 | 140101 | NMB48 | 剧场三周年 新春特别公演 | http://www.bilibili.com/video/BV18h411D7b3?p=2 |  |
-| 140227 | Team N | “ここにだって天使はいる”公演，近藤里奈生诞祭 ht | tp://www.bilibili.com/video/BV1cR4y1W7b1?p=6 |  |
+| 140227 | Team N | “ここにだって天使はいる”公演，近藤里奈生诞祭 | http://www.bilibili.com/video/BV1cR4y1W7b1?p=6 |  |
 | 140306 | Team M | 1st“偶像的黎明”公演～矢仓枫子生诞祭～ |  |  |
-| 140325 | Team N | “ここにだって天使はいる”公演DVD ht | tp://www.bilibili.com/video/bv1Hy4y1G7zA?p=6 |  |
+| 140325 | Team N | “ここにだって天使はいる”公演DVD | http://www.bilibili.com/video/bv1Hy4y1G7zA?p=6 |  |
 | 140413 | Team M | 1st “アイドルの夜明け”公演 山田菜々生诞祭 |  |  |
-| 140414 | Team N | 小笠原茉由生诞祭 3rd“ここにだって天使はいる” ht | tp://www.bilibili.com/video/BV1cR4y1W7b1?p=5 |  |
+| 140414 | Team N | 小笠原茉由生诞祭 3rd“ここにだって天使はいる” | http://www.bilibili.com/video/BV1cR4y1W7b1?p=5 |  |
 | 140416 | Team N | 小笠原茉由移籍仪式 3rd“ここにだって天使はいる”千秋乐 |  |  |
 | 140422 | 上枝Team BII | 3rd“逆上がり”初日公演 |  |  |
 | 140430 | 山本Team N | 4th“ここにだって天使はいる”初日公演 |  |  |
 | 140502 | 山本Team N | 2nd“RESET”初日公演 雷娘移籍后首次亮相 |  |  |
-| 140722 | 山本Team N | 4th“ここにだって天使はいる”山本彩生诞祭 ht | tp://www.bilibili.com/video/BV1464y1D7z9/?p=8 |  |
-| 140729 | 山本Team N | 4th“ここにだって天使はいる”柏木由纪生诞祭 ht | tp://www.bilibili.com/video/av32459705/?p=10 |  |
-| 140922 | Team BII | “逆上がり”渡辺美优纪生诞祭 ht | tp://www.bilibili.com/video/BV1Tp4y1a7ja/?p=8 |  |
+| 140722 | 山本Team N | 4th“ここにだって天使はいる”山本彩生诞祭 | http://www.bilibili.com/video/BV1464y1D7z9/?p=8 |  |
+| 140729 | 山本Team N | 4th“ここにだって天使はいる”柏木由纪生诞祭 | http://www.bilibili.com/video/av32459705/?p=10 |  |
+| 140922 | Team BII | “逆上がり”渡辺美优纪生诞祭 | http://www.bilibili.com/video/BV1Tp4y1a7ja/?p=8 |  |
 | 141021 | Team M | “RESET”白间美瑠生诞祭 |  |  |
 | 150101 | NMB48 | 剧场4周年，新春特别公演 | http://www.bilibili.com/video/BV18h411D7b3?p=3 |  |
 | 150227 | Team M | Reset公演 矢仓枫子生诞祭 |  |  |
-| 150330 | Team N | 4th“ここにだって天使はいる”元N特别公演 ht | tp://www.bilibili.com/video/BV1eK4y1W7P4?p=4 |  |
+| 150330 | Team N | 4th“ここにだって天使はいる”元N特别公演 | http://www.bilibili.com/video/BV1eK4y1W7P4?p=4 |  |
 | 150403 | Team M | Reset公演 山田菜々生诞/卒业祭 |  |  |
 | 150524 | Team N | 柏木由纪送别会 |  |  |
-| 150715 | Team N | “ここにだって天使はいる”山本彩生诞祭 ht | tp://www.bilibili.com/video/BV1464y1D7z9/?p=10 |  |
+| 150715 | Team N | “ここにだって天使はいる”山本彩生诞祭 | http://www.bilibili.com/video/BV1464y1D7z9/?p=10 |  |
 | 150920 | Team BII | 渡辺美优纪生诞祭 | http://www.bilibili.com/video/BV1Tp4y1a7ja?p=10 |  |
 | 151028 | TEAM M | “RESET”白间美瑠 生诞祭 |  |  |
 | 151130 | Team N | “ここにだって天使はいる”须藤凛凛花生诞祭 |  |  |
@@ -80,8 +80,8 @@
 
 | 日期 | 队伍 | 公演 | B站 | 备注 |
 |:---|:---|:---|:---|:---|
-| 170115 | Team N | “目击者”公演初日 ht | tp://www.bilibili.com/video/BV1BS4y1u7fw |  |
-| 170802 | Team N | “目击者”山本彩生诞祭 ht | tp://www.bilibili.com/video/BV1464y1D7z9/?p=12 |  |
+| 170115 | Team N | “目击者”公演初日 | http://www.bilibili.com/video/BV1BS4y1u7fw |  |
+| 170802 | Team N | “目击者”山本彩生诞祭 | http://www.bilibili.com/video/BV1464y1D7z9/?p=12 |  |
 | 170830 | Team N | 须藤凛々花 毕业公演 |  |  |
 | 171203 | Team B2 | 太田梦莉生诞祭 |  |  |
 
@@ -237,7 +237,7 @@
 
 | 日期 | 队伍 | 公演 | B站 | 备注 |
 |:---|:---|:---|:---|:---|
-| 220419 | TeamBII研究生 | “难波笑容开花宣言”公演 ht | tp://www.bilibili.com/video/BV1SY4y1871B/ |  |
+| 220419 | TeamBII研究生 | “难波笑容开花宣言”公演 | http://www.bilibili.com/video/BV1SY4y1871B/ |  |
 
 ------------------------------------------------------------------------
 

@@ -36,6 +36,6 @@ Happy Music Live 中各团参与部分收录到了各团的演唱会页面中。
 | 121221 | 乃木坂46 | 制服のマネキン | http://www.bilibili.com/video/av48102754/ |  |
 | 121228 | 河西智美 | まさか | http://www.bilibili.com/video/av11591216/ |  |
 | 130208 | 柏木由纪 | 草莓小蛋糕+ Talk | http://www.bilibili.com/video/av13940906/?p=4 |  |
-| 130222 | AKB48 | “So Long! ”+Talk ht | tp://www.bilibili.com/video/av11590107/ |  |
+| 130222 | AKB48 | “So Long! ”+Talk | http://www.bilibili.com/video/av11590107/ |  |
 | 130316 | 乃木坂46 | 君の名は希望 | http://www.bilibili.com/video/av60601744 |  |
 | 130322 | HKT48 | Talk + Live | http://www.bilibili.com/video/av34614360/ |  |
