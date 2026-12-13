@@ -1202,7 +1202,7 @@
 <tr>
 <td>DVD</td>
 <td>特典</td>
-<td colspan="5">未放送映像集“这咖喱谁做的” | AKB48 | - | | |</td>
+<td>未放送映像集“这咖喱谁做的”</td><td>AKB48</td><td>-</td><td></td><td></td>
 </tr>
 </tbody>
 </table>

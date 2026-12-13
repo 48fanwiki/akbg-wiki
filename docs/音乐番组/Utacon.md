@@ -154,7 +154,7 @@
 <tr>
 <td>180424</td>
 <td>乃木坂46</td>
-<td colspan="3">20单“synchronicity” | <a href="http://www.bilibili.com/video/BV1GW411L7bs/">http://www.bilibili.com/video/BV1GW411L7bs/</a> | |</td>
+<td>20单“synchronicity”</td><td><a href="http://www.bilibili.com/video/BV1GW411L7bs/">http://www.bilibili.com/video/BV1GW411L7bs/</a></td><td></td>
 </tr>
 <tr>
 <td>180508</td>

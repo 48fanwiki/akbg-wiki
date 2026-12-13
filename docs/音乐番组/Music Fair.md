@@ -44,7 +44,7 @@
 <tr>
 <td>110423</td>
 <td>柏木由纪</td>
-<td colspan="3">“いい日旅立ち”×徳永英明 | <a href="http://www.bilibili.com/video/av6084724/">http://www.bilibili.com/video/av6084724/</a> | |</td>
+<td>“いい日旅立ち”×徳永英明</td><td><a href="http://www.bilibili.com/video/av6084724/">http://www.bilibili.com/video/av6084724/</a></td><td></td>
 </tr>
 <tr>
 <td>110521</td>
@@ -56,7 +56,7 @@
 <tr>
 <td>110528</td>
 <td>AKB48</td>
-<td colspan="3">“Everyday、カチューシャ”TALK+LIVE | <a href="http://www.bilibili.com/video/av6669088/">http://www.bilibili.com/video/av6669088/</a> | 生肉 |</td>
+<td>“Everyday、カチューシャ”TALK+LIVE</td><td><a href="http://www.bilibili.com/video/av6669088/">http://www.bilibili.com/video/av6669088/</a></td><td>生肉</td>
 </tr>
 <tr>
 <td>110723</td>
@@ -75,7 +75,7 @@
 <tr>
 <td>111126</td>
 <td>AKB48 SKE48</td>
-<td colspan="3">法吻×SKE48×走廊7 “Heavy Rotation” | <a href="http://www.bilibili.com/video/av8241964/?p=3">http://www.bilibili.com/video/av8241964/?p=3</a> | |</td>
+<td>法吻×SKE48×走廊7 “Heavy Rotation”</td><td><a href="http://www.bilibili.com/video/av8241964/?p=3">http://www.bilibili.com/video/av8241964/?p=3</a></td><td></td>
 </tr>
 <tr>
 <td>120218</td>
@@ -113,7 +113,7 @@
 <tr>
 <td>130713</td>
 <td>渡边麻友</td>
-<td colspan="3">“小号练习中” | <a href="http://www.bilibili.com/video/av4487383/">http://www.bilibili.com/video/av4487383/</a> | |</td>
+<td>“小号练习中”</td><td><a href="http://www.bilibili.com/video/av4487383/">http://www.bilibili.com/video/av4487383/</a></td><td></td>
 </tr>
 <tr>
 <td>130810</td>
@@ -139,7 +139,7 @@
 <tr>
 <td>131123</td>
 <td>乃木坂46</td>
-<td colspan="3">“バレッタ” | <a href="http://www.bilibili.com/video/BV12t411G7xC/">http://www.bilibili.com/video/BV12t411G7xC/</a> | |</td>
+<td>“バレッタ”</td><td><a href="http://www.bilibili.com/video/BV12t411G7xC/">http://www.bilibili.com/video/BV12t411G7xC/</a></td><td></td>
 </tr>
 <tr>
 <td>131207</td>
@@ -172,7 +172,7 @@
 <tr>
 <td>140705</td>
 <td>乃木坂46</td>
-<td colspan="3">“水色之雨” 八神纯子 Feat.乃木坂46 | <a href="http://www.bilibili.com/video/av1259518/">http://www.bilibili.com/video/av1259518/</a> | |</td>
+<td>“水色之雨” 八神纯子 Feat.乃木坂46</td><td><a href="http://www.bilibili.com/video/av1259518/">http://www.bilibili.com/video/av1259518/</a></td><td></td>
 </tr>
 <tr>
 <td>140712</td>
@@ -184,12 +184,12 @@
 <tr>
 <td>140830</td>
 <td>SKE48</td>
-<td colspan="3">坂本冬美×横山剣×SKE48 “夜桜お七” | <a href="http://www.bilibili.com/video/av9951457/">http://www.bilibili.com/video/av9951457/</a> | 生肉 |</td>
+<td>坂本冬美×横山剣×SKE48 “夜桜お七”</td><td><a href="http://www.bilibili.com/video/av9951457/">http://www.bilibili.com/video/av9951457/</a></td><td>生肉</td>
 </tr>
 <tr>
 <td>140906</td>
 <td>SKE48</td>
-<td colspan="3">“タイガードラゴン”+“不器用太阳” | <a href="http://www.bilibili.com/video/av1547361/">http://www.bilibili.com/video/av1547361/</a> | |</td>
+<td>“タイガードラゴン”+“不器用太阳”</td><td><a href="http://www.bilibili.com/video/av1547361/">http://www.bilibili.com/video/av1547361/</a></td><td></td>
 </tr>
 <tr>
 <td>141025</td>
@@ -201,12 +201,12 @@
 <tr>
 <td>150404</td>
 <td>乃木坂46</td>
-<td colspan="3">“命は美しい”+“My Revolution” | <a href="http://www.bilibili.com/video/av2184336/">http://www.bilibili.com/video/av2184336/</a> | |</td>
+<td>“命は美しい”+“My Revolution”</td><td><a href="http://www.bilibili.com/video/av2184336/">http://www.bilibili.com/video/av2184336/</a></td><td></td>
 </tr>
 <tr>
 <td>150523</td>
 <td>渡辺麻友</td>
-<td colspan="3">“出逢いの続き” Talk+Live | <a href="http://www.bilibili.com/video/av2357604/">http://www.bilibili.com/video/av2357604/</a> | |</td>
+<td>“出逢いの続き” Talk+Live</td><td><a href="http://www.bilibili.com/video/av2357604/">http://www.bilibili.com/video/av2357604/</a></td><td></td>
 </tr>
 <tr>
 <td>150801</td>
@@ -218,12 +218,12 @@
 <tr>
 <td>150815</td>
 <td>渡辺麻友</td>
-<td colspan="3">“DISCOTHEQUE” | <a href="http://www.bilibili.com/video/av2770383/">http://www.bilibili.com/video/av2770383/</a> | |</td>
+<td>“DISCOTHEQUE”</td><td><a href="http://www.bilibili.com/video/av2770383/">http://www.bilibili.com/video/av2770383/</a></td><td></td>
 </tr>
 <tr>
 <td>151031</td>
 <td>乃木坂46</td>
-<td colspan="3">山下久美子x乃木坂46 “So Young” | <a href="http://www.bilibili.com/video/av3151625/">http://www.bilibili.com/video/av3151625/</a> | 生肉 |</td>
+<td>山下久美子x乃木坂46 “So Young”</td><td><a href="http://www.bilibili.com/video/av3151625/">http://www.bilibili.com/video/av3151625/</a></td><td>生肉</td>
 </tr>
 <tr>
 <td>151107</td>
@@ -256,12 +256,12 @@
 <tr>
 <td>160813</td>
 <td>渡辺麻友</td>
-<td colspan="3">菅止戈男 我选的一曲“爱について” | <a href="http://www.bilibili.com/video/av6259307/">http://www.bilibili.com/video/av6259307/</a> | |</td>
+<td>菅止戈男 我选的一曲“爱について”</td><td><a href="http://www.bilibili.com/video/av6259307/">http://www.bilibili.com/video/av6259307/</a></td><td></td>
 </tr>
 <tr>
 <td>160827</td>
 <td>AKB48</td>
-<td colspan="3">45单“分享幸福” | <a href="http://www.bilibili.com/video/av6041810/">http://www.bilibili.com/video/av6041810/</a> | 生肉 |</td>
+<td>45单“分享幸福”</td><td><a href="http://www.bilibili.com/video/av6041810/">http://www.bilibili.com/video/av6041810/</a></td><td>生肉</td>
 </tr>
 <tr>
 <td>161015</td>

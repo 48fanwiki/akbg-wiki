@@ -373,11 +373,11 @@
 <tr>
 <td rowspan="2">200321</td>
 <td>AKB48</td>
-<td colspan="3">“10年樱”+TALK | <a href="http://www.bilibili.com/video/av98197467/">http://www.bilibili.com/video/av98197467/</a> | |</td>
+<td>“10年樱”+TALK</td><td><a href="http://www.bilibili.com/video/av98197467/">http://www.bilibili.com/video/av98197467/</a></td><td></td>
 </tr>
 <tr>
 <td>乃木坂46</td>
-<td colspan="3">“シンクロニシティ”+Talk | <a href="http://www.bilibili.com/video/av98232505/">http://www.bilibili.com/video/av98232505/</a> | |</td>
+<td>“シンクロニシティ”+Talk</td><td><a href="http://www.bilibili.com/video/av98232505/">http://www.bilibili.com/video/av98232505/</a></td><td></td>
 </tr>
 </tbody>
 </table>

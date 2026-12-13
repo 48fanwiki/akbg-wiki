@@ -185,22 +185,22 @@
 <tr>
 <td>120104</td>
 <td>Team 4</td>
-<td colspan="4">1st“仆の太阳”公演 大场美奈复帰 新年初公演（10 11 13期） | | | |</td>
+<td>1st“仆の太阳”公演 大场美奈复帰 新年初公演（10 11 13期）</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>120105</td>
 <td>Team B</td>
-<td colspan="4">5th“シアターの女神”公演 全员新年初公演 | | | |</td>
+<td>5th“シアターの女神”公演 全员新年初公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>120110</td>
 <td>Team K</td>
-<td colspan="4">6th“RESET”公演 梅田彩佳生诞祭（全员出演） | | | |</td>
+<td>6th“RESET”公演 梅田彩佳生诞祭（全员出演）</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>120111</td>
 <td>Team B</td>
-<td colspan="4">5th “シアターの女神”公演 | | | |</td>
+<td>5th “シアターの女神”公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>120114</td>
@@ -213,12 +213,12 @@
 <tr>
 <td>120203</td>
 <td>Team K</td>
-<td colspan="4">6th“RESET”公演 藤江れいな18岁生诞祭 | | | |</td>
+<td>6th“RESET”公演 藤江れいな18岁生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>120210</td>
 <td>Team A</td>
-<td colspan="4">6th“目击者”公演 仲川遥香20岁生诞祭 | | | |</td>
+<td>6th“目击者”公演 仲川遥香20岁生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>120213</td>
@@ -231,7 +231,7 @@
 <tr>
 <td>120309</td>
 <td>Team B</td>
-<td colspan="4">5th“シアターの女神”公演 Team B x Team 4 | <a href="https://www.bilibili.com/video/BV1yW4y167SR?p=4">https://www.bilibili.com/video/BV1yW4y167SR?p=4</a> | | |</td>
+<td>5th“シアターの女神”公演 Team B x Team 4</td><td><a href="https://www.bilibili.com/video/BV1yW4y167SR?p=4">https://www.bilibili.com/video/BV1yW4y167SR?p=4</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>120311</td>
@@ -252,17 +252,17 @@
 <tr>
 <td>120422</td>
 <td>Team B</td>
-<td colspan="4">“シアターの女神”公演 渡辺麻友生诞祭 | <a href="http://www.bilibili.com/video/av30994624/?p=7">http://www.bilibili.com/video/av30994624/?p=7</a> | | |</td>
+<td>“シアターの女神”公演 渡辺麻友生诞祭</td><td><a href="http://www.bilibili.com/video/av30994624/?p=7">http://www.bilibili.com/video/av30994624/?p=7</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>120424</td>
 <td>Team A</td>
-<td colspan="4">“目撃者”公演 筿田麻里子生诞祭 | <a href="http://www.bilibili.com/video/av32582652/?p=5">http://www.bilibili.com/video/av32582652/?p=5</a> | | |</td>
+<td>“目撃者”公演 筿田麻里子生诞祭</td><td><a href="http://www.bilibili.com/video/av32582652/?p=5">http://www.bilibili.com/video/av32582652/?p=5</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>120427</td>
 <td>Team A</td>
-<td colspan="4">6th“目撃者”公演 小嶋阳菜24岁生诞祭 | <a href="http://www.bilibili.com/video/av31089141/?p=7">http://www.bilibili.com/video/av31089141/?p=7</a> | | |</td>
+<td>6th“目撃者”公演 小嶋阳菜24岁生诞祭</td><td><a href="http://www.bilibili.com/video/av31089141/?p=7">http://www.bilibili.com/video/av31089141/?p=7</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>120503</td>
@@ -275,22 +275,22 @@
 <tr>
 <td>120512</td>
 <td>Team 4</td>
-<td colspan="4">1st“仆の太阳”公演 岩田华怜生诞祭 | | | |</td>
+<td>1st“仆の太阳”公演 岩田华怜生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>120601</td>
 <td>Team K</td>
-<td colspan="4">“RESET”公演 松井珠理奈初出演 | | | |</td>
+<td>“RESET”公演 松井珠理奈初出演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>120618</td>
 <td>Team K</td>
-<td colspan="4">6th“RESET”公演 中冢智実生诞祭 | <a href="https://www.bilibili.com/video/BV1PD4y1o79K?p=10">https://www.bilibili.com/video/BV1PD4y1o79K?p=10</a> | | |</td>
+<td>6th“RESET”公演 中冢智実生诞祭</td><td><a href="https://www.bilibili.com/video/BV1PD4y1o79K?p=10">https://www.bilibili.com/video/BV1PD4y1o79K?p=10</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>120623</td>
 <td>AKB48</td>
-<td colspan="4">“RESET”村山彩希生诞祭 | <a href="http://www.bilibili.com/video/BV1Xp4y1D7m7?p=9">http://www.bilibili.com/video/BV1Xp4y1D7m7?p=9</a> | | |</td>
+<td>“RESET”村山彩希生诞祭</td><td><a href="http://www.bilibili.com/video/BV1Xp4y1D7m7?p=9">http://www.bilibili.com/video/BV1Xp4y1D7m7?p=9</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>120629</td>
@@ -303,22 +303,22 @@
 <tr>
 <td>120702</td>
 <td>Team K</td>
-<td colspan="4">6th“RESET”公演 板野友美生诞祭 | | | |</td>
+<td>6th“RESET”公演 板野友美生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>120710</td>
 <td>Team A</td>
-<td colspan="4">“目撃者”公演 前田敦子生诞祭 | <a href="http://www.bilibili.com/video/av31023341/?p=8">http://www.bilibili.com/video/av31023341/?p=8</a> | | |</td>
+<td>“目撃者”公演 前田敦子生诞祭</td><td><a href="http://www.bilibili.com/video/av31023341/?p=8">http://www.bilibili.com/video/av31023341/?p=8</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>120711</td>
 <td>Team4</td>
-<td colspan="4">“我的太阳”公演 加藤玲奈生诞祭 | <a href="http://www.bilibili.com/video/av4257813/?p=2">http://www.bilibili.com/video/av4257813/?p=2</a> | | |</td>
+<td>“我的太阳”公演 加藤玲奈生诞祭</td><td><a href="http://www.bilibili.com/video/av4257813/?p=2">http://www.bilibili.com/video/av4257813/?p=2</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>120721</td>
 <td>Team B</td>
-<td colspan="4">5th“シアターの女神”公演 柏木由纪生诞祭 | <a href="http://www.bilibili.com/video/av32459705/?p=7">http://www.bilibili.com/video/av32459705/?p=7</a> | | |</td>
+<td>5th“シアターの女神”公演 柏木由纪生诞祭</td><td><a href="http://www.bilibili.com/video/av32459705/?p=7">http://www.bilibili.com/video/av32459705/?p=7</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>120723</td>
@@ -354,12 +354,12 @@
 <tr>
 <td>120828</td>
 <td>Team K</td>
-<td colspan="4">6th“RESET”公演 仁藤萌乃生诞祭 | <a href="https://www.bilibili.com/video/BV1PD4y1o79K?p=11">https://www.bilibili.com/video/BV1PD4y1o79K?p=11</a> | | |</td>
+<td>6th“RESET”公演 仁藤萌乃生诞祭</td><td><a href="https://www.bilibili.com/video/BV1PD4y1o79K?p=11">https://www.bilibili.com/video/BV1PD4y1o79K?p=11</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>120917</td>
 <td>Team K</td>
-<td colspan="4">6th“RESET”公演 宫泽佐江生诞祭 | <a href="http://www.bilibili.com/video/av32129374/?p=8">http://www.bilibili.com/video/av32129374/?p=8</a> | | |</td>
+<td>6th“RESET”公演 宫泽佐江生诞祭</td><td><a href="http://www.bilibili.com/video/av32129374/?p=8">http://www.bilibili.com/video/av32129374/?p=8</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>121001</td>
@@ -372,17 +372,17 @@
 <tr>
 <td>121017</td>
 <td>Team B</td>
-<td colspan="4">5th“シアターの女神”公演 —— 佐藤亚美菜22岁生诞祭 | <a href="http://www.bilibili.com/video/av39078251/?p=6">http://www.bilibili.com/video/av39078251/?p=6</a> | | |</td>
+<td>5th“シアターの女神”公演 —— 佐藤亚美菜22岁生诞祭</td><td><a href="http://www.bilibili.com/video/av39078251/?p=6">http://www.bilibili.com/video/av39078251/?p=6</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>121020</td>
 <td>TeamK</td>
-<td colspan="4">“RESET”大岛优子24岁生诞祭 | <a href="http://www.bilibili.com/video/av31578911/?p=7">http://www.bilibili.com/video/av31578911/?p=7</a> | | |</td>
+<td>“RESET”大岛优子24岁生诞祭</td><td><a href="http://www.bilibili.com/video/av31578911/?p=7">http://www.bilibili.com/video/av31578911/?p=7</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>121022</td>
 <td>Team B</td>
-<td colspan="4">5th“シアターの女神”千秋楽公演 | <a href="http://www.bilibili.com/video/av26872968?p=7">http://www.bilibili.com/video/av26872968?p=7</a> | | |</td>
+<td>5th“シアターの女神”千秋楽公演</td><td><a href="http://www.bilibili.com/video/av26872968?p=7">http://www.bilibili.com/video/av26872968?p=7</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>121024</td>
@@ -411,7 +411,7 @@
 <tr>
 <td>121029</td>
 <td>TeamA</td>
-<td colspan="4">“目击者”千秋乐公演 | <a href="http://www.bilibili.com/video/av27047636/?p=5">http://www.bilibili.com/video/av27047636/?p=5</a> | | |</td>
+<td>“目击者”千秋乐公演</td><td><a href="http://www.bilibili.com/video/av27047636/?p=5">http://www.bilibili.com/video/av27047636/?p=5</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>121101</td>
@@ -746,17 +746,17 @@
 <tr>
 <td>150108</td>
 <td>Team K</td>
-<td colspan="4">“RESET”公演 新年初公演 | | | |</td>
+<td>“RESET”公演 新年初公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150130</td>
 <td>Team K</td>
-<td colspan="4">“RESET”公演 西野未姫TK初公演 | | | |</td>
+<td>“RESET”公演 西野未姫TK初公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150211</td>
 <td>Team 4</td>
-<td colspan="4">“偶像的黎明”公演 向井地美音生诞祭 | | | |</td>
+<td>“偶像的黎明”公演 向井地美音生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150213</td>
@@ -769,17 +769,17 @@
 <tr>
 <td>150219</td>
 <td>Team 4</td>
-<td colspan="4">“偶像的黎明”公演 木崎ゆりあ生诞祭 | | | |</td>
+<td>“偶像的黎明”公演 木崎ゆりあ生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150220</td>
 <td>Team 4</td>
-<td colspan="4">“偶像的黎明” 茂木忍生诞祭 | <a href="https://www.bilibili.com/video/BV1zG4y1z76c?p=3">https://www.bilibili.com/video/BV1zG4y1z76c?p=3</a> | | |</td>
+<td>“偶像的黎明” 茂木忍生诞祭</td><td><a href="https://www.bilibili.com/video/BV1zG4y1z76c?p=3">https://www.bilibili.com/video/BV1zG4y1z76c?p=3</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>150224</td>
 <td>Team A</td>
-<td colspan="4">“恋爱禁止条例”公演 川荣李奈生诞祭 | | | |</td>
+<td>“恋爱禁止条例”公演 川荣李奈生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150311</td>
@@ -792,17 +792,17 @@
 <tr>
 <td>150313</td>
 <td>Team A</td>
-<td colspan="4">“恋爱禁止条例”公演 小嶋菜月生诞祭 | | | |</td>
+<td>“恋爱禁止条例”公演 小嶋菜月生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150406</td>
 <td>Team 4</td>
-<td colspan="4">“偶像的黎明” 西野未姫生诞祭 | | | |</td>
+<td>“偶像的黎明” 西野未姫生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150420</td>
 <td>Team A</td>
-<td colspan="4">“恋爱禁止条例”公演 高桥南生诞祭 | <a href="http://www.bilibili.com/video/av31617990/?p=11">http://www.bilibili.com/video/av31617990/?p=11</a> | | |</td>
+<td>“恋爱禁止条例”公演 高桥南生诞祭</td><td><a href="http://www.bilibili.com/video/av31617990/?p=11">http://www.bilibili.com/video/av31617990/?p=11</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>150428</td>
@@ -823,42 +823,42 @@
 <tr>
 <td>150513</td>
 <td>Team A</td>
-<td colspan="4">“恋爱禁止条例”公演 宫胁咲良 生诞祭 | | | |</td>
+<td>“恋爱禁止条例”公演 宫胁咲良 生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150514</td>
 <td>Team B</td>
-<td colspan="4">“睡衣兜风”公演 生驹里奈送别会 | <a href="http://www.bilibili.com/video/av2433641/">http://www.bilibili.com/video/av2433641/</a> | | |</td>
+<td>“睡衣兜风”公演 生驹里奈送别会</td><td><a href="http://www.bilibili.com/video/av2433641/">http://www.bilibili.com/video/av2433641/</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>150519</td>
 <td>Team 4</td>
-<td colspan="4">“偶像的黎明”公演 | | | |</td>
+<td>“偶像的黎明”公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150520</td>
 <td>Team A</td>
-<td colspan="4">“恋爱禁止条例”公演 岛崎遥香生诞祭 | | | |</td>
+<td>“恋爱禁止条例”公演 岛崎遥香生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150528</td>
 <td>Team 4</td>
-<td colspan="4">“偶像的黎明” 小谷里歩送别会 | | | |</td>
+<td>“偶像的黎明” 小谷里歩送别会</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150615</td>
 <td>Team 4</td>
-<td colspan="4">“偶像的黎明” 北泽早纪生诞祭 | | | |</td>
+<td>“偶像的黎明” 北泽早纪生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150621</td>
 <td>Team 4</td>
-<td colspan="4">“偶像的黎明” 村山彩希生诞祭 | | | |</td>
+<td>“偶像的黎明” 村山彩希生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150623</td>
 <td>Team A</td>
-<td colspan="4">“恋爱禁止条例”公演 中西智代梨生诞祭 | | | |</td>
+<td>“恋爱禁止条例”公演 中西智代梨生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150624</td>
@@ -871,17 +871,17 @@
 <tr>
 <td>150625</td>
 <td>Team K</td>
-<td colspan="4">“RESET”公演 小嶋真子生诞祭 | | | |</td>
+<td>“RESET”公演 小嶋真子生诞祭</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150626</td>
 <td>Team A</td>
-<td colspan="4">“恋爱禁止条例”公演 松井咲子毕业公演 | | | |</td>
+<td>“恋爱禁止条例”公演 松井咲子毕业公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150702</td>
 <td>Team 4</td>
-<td colspan="4">“偶像的黎明” 女性限定公演 | | | |</td>
+<td>“偶像的黎明” 女性限定公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150707</td>
@@ -894,7 +894,7 @@
 <tr>
 <td>150711</td>
 <td>Team 4</td>
-<td colspan="4">“偶像的黎明”公演 加藤玲奈生诞祭 | <a href="http://www.bilibili.com/video/av4257813/?p=5">http://www.bilibili.com/video/av4257813/?p=5</a> | | |</td>
+<td>“偶像的黎明”公演 加藤玲奈生诞祭</td><td><a href="http://www.bilibili.com/video/av4257813/?p=5">http://www.bilibili.com/video/av4257813/?p=5</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>150716</td>
@@ -907,17 +907,17 @@
 <tr>
 <td>150728</td>
 <td>Team B</td>
-<td colspan="4">“睡衣兜风”公演 渡辺麻友生诞祭 | <a href="http://www.bilibili.com/video/av30994624/?p=13">http://www.bilibili.com/video/av30994624/?p=13</a> | | |</td>
+<td>“睡衣兜风”公演 渡辺麻友生诞祭</td><td><a href="http://www.bilibili.com/video/av30994624/?p=13">http://www.bilibili.com/video/av30994624/?p=13</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>150804</td>
 <td>Team A</td>
-<td colspan="4">“恋爱禁止条例”公演 川荣李奈毕业公演 | | | |</td>
+<td>“恋爱禁止条例”公演 川荣李奈毕业公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150805</td>
 <td>Team 4</td>
-<td colspan="4">“偶像的黎明” 小林茉里奈毕业公演 | | | |</td>
+<td>“偶像的黎明” 小林茉里奈毕业公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150816</td>
@@ -938,27 +938,27 @@
 <tr>
 <td>150823</td>
 <td>Team A</td>
-<td colspan="4">“恋爱禁止条例” 千秋楽公演 | <a href="http://www.bilibili.com/video/av27047636/?p=13">http://www.bilibili.com/video/av27047636/?p=13</a> | | |</td>
+<td>“恋爱禁止条例” 千秋楽公演</td><td><a href="http://www.bilibili.com/video/av27047636/?p=13">http://www.bilibili.com/video/av27047636/?p=13</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>150824</td>
 <td>Team 4</td>
-<td colspan="4">“偶像的黎明” 千秋楽公演 | | | |</td>
+<td>“偶像的黎明” 千秋楽公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150826</td>
 <td>TeamB</td>
-<td colspan="4">“睡衣兜风” 千秋楽公演 | <a href="http://www.bilibili.com/video/av2907836/">http://www.bilibili.com/video/av2907836/</a> | | |</td>
+<td>“睡衣兜风” 千秋楽公演</td><td><a href="http://www.bilibili.com/video/av2907836/">http://www.bilibili.com/video/av2907836/</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>150905</td>
 <td>Team 8</td>
-<td colspan="4">“想见你”初日公演 | | | |</td>
+<td>“想见你”初日公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150913</td>
 <td>AKB48</td>
-<td colspan="4">春风亭小朝 “亚当夏娃的肋骨”初日 | | | |</td>
+<td>春风亭小朝 “亚当夏娃的肋骨”初日</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>150919</td>
@@ -987,7 +987,7 @@
 <tr>
 <td>151008</td>
 <td>AKB48</td>
-<td colspan="4">岩立沙穂生诞祭“青春はまだ终わらない” | <a href="https://www.bilibili.com/video/BV11F411a7WG?p=5">https://www.bilibili.com/video/BV11F411a7WG?p=5</a> | | |</td>
+<td>岩立沙穂生诞祭“青春はまだ终わらない”</td><td><a href="https://www.bilibili.com/video/BV11F411a7WG?p=5">https://www.bilibili.com/video/BV11F411a7WG?p=5</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>151012</td>
@@ -1085,7 +1085,7 @@
 <tr>
 <td>151210</td>
 <td>峰岸Team4</td>
-<td colspan="4">春风亭小朝“イヴはアダムの肋骨”公演 —— 峰岸南23岁生诞祭 | <a href="http://www.bilibili.com/video/av31617990/?p=20">http://www.bilibili.com/video/av31617990/?p=20</a> | | |</td>
+<td>春风亭小朝“イヴはアダムの肋骨”公演 —— 峰岸南23岁生诞祭</td><td><a href="http://www.bilibili.com/video/av31617990/?p=20">http://www.bilibili.com/video/av31617990/?p=20</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>151212</td>
@@ -1098,17 +1098,17 @@
 <tr>
 <td>151220</td>
 <td>Team 4</td>
-<td colspan="4">春风亭小朝 “夏娃在亚当的肋骨” 名取稚菜 卒业公演 | | | |</td>
+<td>春风亭小朝 “夏娃在亚当的肋骨” 名取稚菜 卒业公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>151224</td>
 <td>Team K</td>
-<td colspan="4">“最后的钟声响起” 松井珠理奈送行会 | | | |</td>
+<td>“最后的钟声响起” 松井珠理奈送行会</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>151226</td>
 <td>Team B</td>
-<td colspan="4">“现在恋爱中”初日公演 | <a href="http://www.bilibili.com/video/av26872968/?p=12">http://www.bilibili.com/video/av26872968/?p=12</a> | | |</td>
+<td>“现在恋爱中”初日公演</td><td><a href="http://www.bilibili.com/video/av26872968/?p=12">http://www.bilibili.com/video/av26872968/?p=12</a></td><td></td><td></td>
 </tr>
 </tbody>
 </table>
@@ -1219,12 +1219,12 @@
 <tr>
 <td>170112</td>
 <td>Team4</td>
-<td colspan="4">“不能让梦想死去”公演 | | | |</td>
+<td>“不能让梦想死去”公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>170117</td>
 <td>AKB48</td>
-<td colspan="4">小嶋阳菜“好感度爆上” 大家志津香生诞祭 | <a href="http://www.bilibili.com/video/av40980746/?p=18">http://www.bilibili.com/video/av40980746/?p=18</a> | | |</td>
+<td>小嶋阳菜“好感度爆上” 大家志津香生诞祭</td><td><a href="http://www.bilibili.com/video/av40980746/?p=18">http://www.bilibili.com/video/av40980746/?p=18</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>170203</td>
@@ -1245,7 +1245,7 @@
 <tr>
 <td>170213</td>
 <td>AKB48</td>
-<td colspan="4">小嶋阳菜“好感度爆上” | <a href="http://www.bilibili.com/video/av40980746/?p=19">http://www.bilibili.com/video/av40980746/?p=19</a> | | |</td>
+<td>小嶋阳菜“好感度爆上”</td><td><a href="http://www.bilibili.com/video/av40980746/?p=19">http://www.bilibili.com/video/av40980746/?p=19</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>170215</td>
@@ -1258,7 +1258,7 @@
 <tr>
 <td>170228</td>
 <td>AKB48</td>
-<td colspan="4">“密涅瓦呀、起风吧” 初日 | <a href="https://www.bilibili.com/video/BV1VZmRYzE4U" class="uri">https://www.bilibili.com/video/BV1VZmRYzE4U</a> | | |</td>
+<td>“密涅瓦呀、起风吧” 初日</td><td><a href="https://www.bilibili.com/video/BV1VZmRYzE4U" class="uri">https://www.bilibili.com/video/BV1VZmRYzE4U</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>170305</td>
@@ -1343,7 +1343,7 @@
 <tr>
 <td>170407</td>
 <td>AKB48</td>
-<td colspan="4">小嶋阳菜“好感度爆上” | <a href="http://www.bilibili.com/video/av40980746/?p=23">http://www.bilibili.com/video/av40980746/?p=23</a> | | |</td>
+<td>小嶋阳菜“好感度爆上”</td><td><a href="http://www.bilibili.com/video/av40980746/?p=23">http://www.bilibili.com/video/av40980746/?p=23</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>170408</td>
@@ -1364,7 +1364,7 @@
 <tr>
 <td>170413</td>
 <td>AKB48</td>
-<td colspan="4">小嶋阳菜“好感度爆上” | <a href="http://www.bilibili.com/video/av40980746/?p=24">http://www.bilibili.com/video/av40980746/?p=24</a> | | |</td>
+<td>小嶋阳菜“好感度爆上”</td><td><a href="http://www.bilibili.com/video/av40980746/?p=24">http://www.bilibili.com/video/av40980746/?p=24</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>170414</td>
@@ -1383,7 +1383,7 @@
 <td>本篇</td>
 </tr>
 <tr>
-<td colspan="3"><a href="AKB演唱会合集#.E3.81.93.E3.81.98.E3.81.BE.E3.81.A4.E3.82.8A.EF.BD.9E.E5.B0.8F.E5.B6.8B.E9.99.BD.E8.8F.9C.E6.84.9F.E8.AC.9D.E7.A5.AD.EF.BD.9E.EF.BC.882017.E5.B9.B42.E6.9C.8821.E6.97.A5.7E2.E6.9C.8822.E6.97.A5.2C.E5.9B.BD.E7.AB.8B.E4.BB.A3.E3.80.85.E6.9C.A8.E7.AB.B6.E6.8A.80.E5.A0.B4.E7.AC.AC.E4.B8.80.E4.BD.93.E8.82.B2.E9.A4.A8.EF.BC.89" title="相同视频收录于小嶋阳菜感谢祭追加特典">相同视频收录于小嶋阳菜感谢祭追加特典</a> | | 花絮 生肉 |</td>
+<td><a href="AKB演唱会合集#.E3.81.93.E3.81.98.E3.81.BE.E3.81.A4.E3.82.8A.EF.BD.9E.E5.B0.8F.E5.B6.8B.E9.99.BD.E8.8F.9C.E6.84.9F.E8.AC.9D.E7.A5.AD.EF.BD.9E.EF.BC.882017.E5.B9.B42.E6.9C.8821.E6.97.A5.7E2.E6.9C.8822.E6.97.A5.2C.E5.9B.BD.E7.AB.8B.E4.BB.A3.E3.80.85.E6.9C.A8.E7.AB.B6.E6.8A.80.E5.A0.B4.E7.AC.AC.E4.B8.80.E4.BD.93.E8.82.B2.E9.A4.A8.EF.BC.89" title="相同视频收录于小嶋阳菜感谢祭追加特典">相同视频收录于小嶋阳菜感谢祭追加特典</a></td><td></td><td>花絮 生肉</td>
 </tr>
 <tr>
 <td>170505</td>
@@ -1500,12 +1500,12 @@
 <tr>
 <td>170720</td>
 <td>AKB48</td>
-<td colspan="4">井上“神曲缚り”公演初日 | <a href="https://www.bilibili.com/video/BV1eu411a72T?p=6">https://www.bilibili.com/video/BV1eu411a72T?p=6</a> | | |</td>
+<td>井上“神曲缚り”公演初日</td><td><a href="https://www.bilibili.com/video/BV1eu411a72T?p=6">https://www.bilibili.com/video/BV1eu411a72T?p=6</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>170728</td>
 <td>AKB48</td>
-<td colspan="4">“Let's Go研究生”初日 | | | |</td>
+<td>“Let's Go研究生”初日</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>170731</td>
@@ -1542,12 +1542,12 @@
 <tr>
 <td>170816</td>
 <td>AKB48</td>
-<td colspan="4">“世界充满了梦想”初日 | | | |</td>
+<td>“世界充满了梦想”初日</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>170817</td>
 <td>AKB48</td>
-<td colspan="4">井上“神曲缚り”昼公演 | | | |</td>
+<td>井上“神曲缚り”昼公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>170817</td>
@@ -1568,7 +1568,7 @@
 <tr>
 <td>170902</td>
 <td>Team 8</td>
-<td colspan="4">“Top Reed名人公演”初日 | | | |</td>
+<td>“Top Reed名人公演”初日</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>170903</td>
@@ -1709,12 +1709,12 @@
 <tr>
 <td>171211</td>
 <td>Team B</td>
-<td colspan="4">“ただいま　恋爱中”公演 | | | |</td>
+<td>“ただいま　恋爱中”公演</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>171212</td>
 <td>16期生</td>
-<td colspan="4">“レッツゴー研究生！”公演 田口爱佳 生诞祭 | <a href="https://www.bilibili.com/video/BV13t411w7YM">https://www.bilibili.com/video/BV13t411w7YM</a> | | |</td>
+<td>“レッツゴー研究生！”公演 田口爱佳 生诞祭</td><td><a href="https://www.bilibili.com/video/BV13t411w7YM">https://www.bilibili.com/video/BV13t411w7YM</a></td><td></td><td></td>
 </tr>
 <tr>
 <td>171216</td>

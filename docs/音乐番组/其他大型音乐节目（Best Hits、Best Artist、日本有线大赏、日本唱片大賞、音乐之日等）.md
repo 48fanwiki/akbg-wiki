@@ -711,7 +711,7 @@
 <tr>
 <td rowspan="6">190706</td>
 <td>AKB48 乃木坂46</td>
-<td colspan="3">里配信“大魔王の部屋” | <a href="http://www.bilibili.com/video/av58176612/?p=2">http://www.bilibili.com/video/av58176612/?p=2</a> <a href="http://www.bilibili.com/video/av58109807/">http://www.bilibili.com/video/av58109807/</a> | |</td>
+<td>里配信“大魔王の部屋”</td><td><a href="http://www.bilibili.com/video/av58176612/?p=2">http://www.bilibili.com/video/av58176612/?p=2</a> <a href="http://www.bilibili.com/video/av58109807/">http://www.bilibili.com/video/av58109807/</a></td><td></td>
 </tr>
 <tr>
 <td>48系+乃木坂46</td>
@@ -746,19 +746,19 @@
 <tr>
 <td rowspan="4">200912</td>
 <td>AKB48</td>
-<td colspan="3">Heavy Rotation+待ちぶせ 里配信“大魔王の部屋” | <a href="http://www.bilibili.com/video/BV1HD4y1o7Wk/">http://www.bilibili.com/video/BV1HD4y1o7Wk/</a> <a href="http://www.bilibili.com/video/BV15K4y1Y7QY/">http://www.bilibili.com/video/BV15K4y1Y7QY/</a> | |</td>
+<td>Heavy Rotation+待ちぶせ 里配信“大魔王の部屋”</td><td><a href="http://www.bilibili.com/video/BV1HD4y1o7Wk/">http://www.bilibili.com/video/BV1HD4y1o7Wk/</a> <a href="http://www.bilibili.com/video/BV15K4y1Y7QY/">http://www.bilibili.com/video/BV15K4y1Y7QY/</a></td><td></td>
 </tr>
 <tr>
 <td>乃木坂46</td>
-<td colspan="3">Girls Rule 不要脱人家的水手服啦 Route 246 &amp; 小室哲哉串烧SP 里配信“大魔王の部屋” | <a href="http://www.bilibili.com/video/BV1PT4y1A7dn/">http://www.bilibili.com/video/BV1PT4y1A7dn/</a> <a href="http://www.bilibili.com/video/BV1o54y127kp/">http://www.bilibili.com/video/BV1o54y127kp/</a> <a href="http://www.bilibili.com/video/BV1G54y1m7HM/">http://www.bilibili.com/video/BV1G54y1m7HM/</a> <a href="http://www.bilibili.com/video/BV1Ci4y177JL/">http://www.bilibili.com/video/BV1Ci4y177JL/</a> | |</td>
+<td>Girls Rule 不要脱人家的水手服啦 Route 246 &amp; 小室哲哉串烧SP 里配信“大魔王の部屋”</td><td><a href="http://www.bilibili.com/video/BV1PT4y1A7dn/">http://www.bilibili.com/video/BV1PT4y1A7dn/</a> <a href="http://www.bilibili.com/video/BV1o54y127kp/">http://www.bilibili.com/video/BV1o54y127kp/</a> <a href="http://www.bilibili.com/video/BV1G54y1m7HM/">http://www.bilibili.com/video/BV1G54y1m7HM/</a> <a href="http://www.bilibili.com/video/BV1Ci4y177JL/">http://www.bilibili.com/video/BV1Ci4y177JL/</a></td><td></td>
 </tr>
 <tr>
 <td>榉坂46</td>
-<td colspan="3">谁来敲钟 里配信“大魔王の部屋” | <a href="http://www.bilibili.com/video/BV12y4y1y7Ey/">http://www.bilibili.com/video/BV12y4y1y7Ey/</a> <a href="http://www.bilibili.com/video/BV1zV411m71U/">http://www.bilibili.com/video/BV1zV411m71U/</a> | |</td>
+<td>谁来敲钟 里配信“大魔王の部屋”</td><td><a href="http://www.bilibili.com/video/BV12y4y1y7Ey/">http://www.bilibili.com/video/BV12y4y1y7Ey/</a> <a href="http://www.bilibili.com/video/BV1zV411m71U/">http://www.bilibili.com/video/BV1zV411m71U/</a></td><td></td>
 </tr>
 <tr>
 <td>日向坂46</td>
-<td colspan="3">小心机也可爱 只当朋友也没关系 里配信“大魔王の部屋” | <a href="http://www.bilibili.com/video/BV1e64y1F7uJ/">http://www.bilibili.com/video/BV1e64y1F7uJ/</a> <a href="http://www.bilibili.com/video/BV1nf4y1D7Hu/">http://www.bilibili.com/video/BV1nf4y1D7Hu/</a> <a href="http://www.bilibili.com/video/BV13K4y1a7kW/">http://www.bilibili.com/video/BV13K4y1a7kW/</a> | |</td>
+<td>小心机也可爱 只当朋友也没关系 里配信“大魔王の部屋”</td><td><a href="http://www.bilibili.com/video/BV1e64y1F7uJ/">http://www.bilibili.com/video/BV1e64y1F7uJ/</a> <a href="http://www.bilibili.com/video/BV1nf4y1D7Hu/">http://www.bilibili.com/video/BV1nf4y1D7Hu/</a> <a href="http://www.bilibili.com/video/BV13K4y1a7kW/">http://www.bilibili.com/video/BV13K4y1a7kW/</a></td><td></td>
 </tr>
 </tbody>
 </table>

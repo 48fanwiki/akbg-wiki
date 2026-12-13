@@ -179,7 +179,7 @@ MC：中居正広
 <tr>
 <td>第19回</td>
 <td>140915</td>
-<td colspan="4">“我最擅长的嗨歌”横尾师匠的Rap天赋被发掘？！ | 指原莉乃、小笠原茉由 | <a href="http://www.bilibili.com/video/av1559592/">http://www.bilibili.com/video/av1559592/</a> | |</td>
+<td>“我最擅长的嗨歌”横尾师匠的Rap天赋被发掘？！</td><td>指原莉乃、小笠原茉由</td><td><a href="http://www.bilibili.com/video/av1559592/">http://www.bilibili.com/video/av1559592/</a></td><td></td>
 </tr>
 <tr>
 <td>SP</td>

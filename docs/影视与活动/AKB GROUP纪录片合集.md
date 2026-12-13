@@ -152,7 +152,7 @@
 <td>DVD</td>
 <td>AKB48 10年の轨迹</td>
 <td>特典</td>
-<td colspan="2">相同视频收录于AKB单曲特典7专 | |</td>
+<td>相同视频收录于AKB单曲特典7专</td><td></td>
 </tr>
 <tr>
 <td rowspan="4">2016</td>
