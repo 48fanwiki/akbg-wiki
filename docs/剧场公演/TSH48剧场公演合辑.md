@@ -184,8 +184,8 @@
 |  |  | <https://www.bilibili.com/video/BV1eF411x7Sr> |  | 弹幕版 |
 | 220227 | 春日特别公演 | <https://www.bilibili.com/video/BV1qm4y1R76V> |  |  |
 | 230108 | 新春缩略の图 | <https://www.bilibili.com/video/BV1Ze4y137TD> |  |  |
-| 220827 午场 | 缩略图“回归”公演 \<h | https://www.bilibili.com/video/BV1hU4y167fb\> | 程 | 安子生日公演 |
-| 220827 晚场 | 缩略图“回归”公演 \<h | https://www.bilibili.com/video/BV1uG41157z3\> | 桂 | 楚楚生日公演 桂楚楚百场公演 |
+| 220827 午场 | 缩略图“回归”公演| https://www.bilibili.com/video/BV1hU4y167fb| 程安子生日公演 ||
+| 220827 晚场 | 缩略图“回归”公演| https://www.bilibili.com/video/BV1uG41157z3| 桂楚楚生日公演 桂楚楚百场公演 ||
 |  |  | <https://www.bilibili.com/video/BV13T411c7Rt> |  | 弹幕版 |
 | 220828 | 夏日季特别演出 | <https://www.bilibili.com/video/BV1FG4y1k7wx> |  |  |
 

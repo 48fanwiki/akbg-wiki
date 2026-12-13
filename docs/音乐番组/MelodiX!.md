@@ -12,9 +12,9 @@
   | 110129 | 走廊奔跑队7 板野友美 | 挑战即兴表演 麻友喜欢的人被爆出？ | http://www.bilibili.com/video/av6410109/ |  |
   | 110827 | DIVA | 大喜利挑战 | http://www.bilibili.com/video/av39098254/ |  |
   | 120826 | 乃木坂46 | 走れ!Bicycle | http://www.bilibili.com/video/av50561864/ |  |
-  | 150803 | 板野友美 | “Gimme Gimme Luv”+ Talk ht | tp://www.bilibili.com/video/av2719951/ |  |
+  | 150803 | 板野友美 | “Gimme Gimme Luv”+ Talk | http://www.bilibili.com/video/av2719951/ |  |
   | 171031 | 山本彩 | SOLO的烦恼等 | http://www.bilibili.com/video/av18835622/ |  |
-  | 180109 | 乃木坂46 | “My rule”TV初披露 ht | tp://www.bilibili.com/video/av18169720/ |  |
+  | 180109 | 乃木坂46 | “My rule”TV初披露 | http://www.bilibili.com/video/av18169720/ |  |
   | 181112 | 乃木坂46 | under成员特辑 | http://www.bilibili.com/video/av35930524/ |  |
   | 181210 | AKB48 | 池水选拔 | http://www.bilibili.com/video/av38067241/ |  |
   | 181227 | 乃木坂46 | 20单+21单 | http://www.bilibili.com/video/av39203296/ |  |

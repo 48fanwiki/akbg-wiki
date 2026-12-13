@@ -254,10 +254,10 @@
 | 120622 | 前田敦子 | 你就是我，采访阿酱家乡的小学生 |  |  |
 | 120727 | 渡边麻友 | 大人Jelly Beans | https://www.bilibili.com/video/BV1nU4y1U7E5/p=13 |  |
 | 120817 | AKB48 | 前田敦子卒业特辑 飞翔+马尾+梦之河 | <https://www.bilibili.com/video/BV1iT411X7RE/p=14> |  |
-| 120831 | AKB48 | 格子花纹，实现东蛋梦想及阿酱毕业后的首次MS | [\<https://www.bilibili.com/video/BV1iT411X7RE/p=18\>](https://www.bilibili.com/video/BV1iT411X7RE/p=14) |  |
-| 120907 | AKB48 | 格子花纹+First Rabbit，谈小嶋阳菜的天才 | [\<https://www.bilibili.com/video/BV1iT411X7RE/p=19\>](https://www.bilibili.com/video/BV1iT411X7RE/p=14) | 初兔是P20 |
-| 121005 | AKB48 | UZA，同时期出道最畅销SP | [\<https://www.bilibili.com/video/BV1iT411X7RE/p=23\>](https://www.bilibili.com/video/BV1iT411X7RE/p=14) |  |
-| 121109 | AKB48 | UZA+重力共鸣+talk | [\<https://www.bilibili.com/video/BV1iT411X7RE/p=27\>](https://www.bilibili.com/video/BV1iT411X7RE/p=14) |  |
+| 120831 | AKB48 | 格子花纹，实现东蛋梦想及阿酱毕业后的首次MS | https://www.bilibili.com/video/BV1iT411X7RE/p=18 |  |
+| 120907 | AKB48 | 格子花纹+First Rabbit，谈小嶋阳菜的天才 | https://www.bilibili.com/video/BV1iT411X7RE/p=19 | 初兔是P20 |
+| 121005 | AKB48 | UZA，同时期出道最畅销SP | https://www.bilibili.com/video/BV1iT411X7RE/p=23 |  |
+| 121109 | AKB48 | UZA+重力共鸣+talk | https://www.bilibili.com/video/BV1iT411X7RE/p=27 |  |
 | 121123 | 渡边麻友 | 发光体 | https://www.bilibili.com/video/BV1nU4y1U7E5/p=15 |  |
 
 ------------------------------------------------------------------------
