@@ -28,10 +28,12 @@
 <p>祝SKE48 17岁生日快乐！</p>
 <p>本次周年演唱会分为两天，每天一场</p>
 <p>每天有不同主题，第一天是……第二天是……</p></td>
-<td colspan="2"><a href="文件:测试.png" title="缩略图">缩略图</a> | <small>歌单</small><small> | | M01</small><small><br />
-| M02</small><small><br />
-| M03</small><small><br />
-| M04 测试Test</small> | | | |</td>
+<td><a href="文件:测试.png" title="缩略图">缩略图</a></td>
+<td><small>歌单</small><small><br />
+M01</small><small><br />
+M02</small><small><br />
+M03</small><small><br />
+M04 测试Test</small></td>
 </tr>
 <tr>
 <td></td>
