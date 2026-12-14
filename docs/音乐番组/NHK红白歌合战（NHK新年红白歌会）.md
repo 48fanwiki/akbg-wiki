@@ -183,16 +183,31 @@
 </tr>
 <tr>
 <td rowspan="2">161231</td>
-<td colspan="4" rowspan="5">渡边直美的“红白休息室talk” | 长滨 小林 志田 理佐 生田 松村 高山 | <a href="http://www.bilibili.com/video/av7795755/">http://www.bilibili.com/video/av7795755/</a> | | +——————————————————————–+—————————————————————————————–+—— | 山本彩 | <a href="http://www.bilibili.com/video/av7823928/">http://www.bilibili.com/video/av7823928/</a> | +——————————————————————–+—————————————————————————————–+—— | 生田绘梨花 星野南 新内真衣 中田花奈 松村沙友理 井上小百合 高山一実 | <a href="http://www.bilibili.com/video/av17832517/">http://www.bilibili.com/video/av17832517/</a> | +——————————————————————–+—————————————————————————————–+—— | 长滨ねる 织田奈那 渡邉理佐 渡边梨加 | <a href="http://www.bilibili.com/video/av17839843/">http://www.bilibili.com/video/av17839843/</a> | +——————————————————————–+—————————————————————————————–+—— | 渡边麻友 指原莉乃 柏木由纪 松井珠理奈 山本彩 横山由依 宫胁咲良 | <a href="http://www.bilibili.com/video/av17898997/">http://www.bilibili.com/video/av17898997/</a> |</td>
+<td rowspan="5">渡边直美的“红白休息室talk”</td>
+<td>长滨 小林 志田 理佐<br>生田 松村 高山</td>
+<td><a href="http://www.bilibili.com/video/av7795755/">http://www.bilibili.com/video/av7795755/</a></td>
+<td></td>
 </tr>
 <tr>
+<td>山本彩</td>
+<td><a href="http://www.bilibili.com/video/av7823928/">http://www.bilibili.com/video/av7823928/</a></td>
+<td></td>
 </tr>
 <tr>
 <td rowspan="3">171231</td>
+<td>生田绘梨花 星野南<br>新内真衣 中田花奈<br>松村沙友理 井上小百合 高山一実</td>
+<td><a href="http://www.bilibili.com/video/av17832517/">http://www.bilibili.com/video/av17832517/</a></td>
+<td></td>
 </tr>
 <tr>
+<td>长滨ねる 织田奈那<br>渡邉理佐 渡边梨加</td>
+<td><a href="http://www.bilibili.com/video/av17839843/">http://www.bilibili.com/video/av17839843/</a></td>
+<td></td>
 </tr>
 <tr>
+<td>渡边麻友 指原莉乃 柏木由纪<br>松井珠理奈 山本彩<br>横山由依 宫胁咲良</td>
+<td><a href="http://www.bilibili.com/video/av17898997/">http://www.bilibili.com/video/av17898997/</a></td>
+<td></td>
 </tr>
 <tr>
 <td>181229</td>
