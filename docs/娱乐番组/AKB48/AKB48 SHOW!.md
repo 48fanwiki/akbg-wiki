@@ -1730,7 +1730,7 @@
 <tr>
 <td>100</td>
 <td>160116</td>
-<td>放送100回记念名场面发表 总监督说教部屋：木﨑ゆりあ 潜入系列：舞台剧“DNA-SHARAKU”</td><td><a href="http://www.bilibili.com/video/av3622674/">http://www.bilibili.com/video/av3622674/</a></td><td></td><td></td><td></td><td></td>
+<td colspan="4">放送100回记念名场面发表 总监督说教部屋：木﨑ゆりあ 潜入系列：舞台剧“DNA-SHARAKU”</td><td><a href="http://www.bilibili.com/video/av3622674/">http://www.bilibili.com/video/av3622674/</a></td><td></td>
 </tr>
 <tr>
 <td>SP</td>
@@ -1810,7 +1810,7 @@
 <td>108</td>
 <td>160402</td>
 <td>《chicken line》 (SKE48)</td>
-<td>潜入系列：Team A 新公演 “Maxとき315号”摄影篇 AKB48 灾地访问</td><td><a href="http://www.bilibili.com/video/av4278635/">http://www.bilibili.com/video/av4278635/</a></td><td></td><td></td><td></td>
+<td colspan="3">潜入系列：Team A 新公演 “Maxとき315号”摄影篇 AKB48 灾地访问</td><td><a href="http://www.bilibili.com/video/av4278635/">http://www.bilibili.com/video/av4278635/</a></td><td></td>
 </tr>
 <tr>
 <td>109</td>
@@ -2383,7 +2383,7 @@
 <td>165</td>
 <td>171014</td>
 <td>《さくらんぼを结べるか?》 （HKT48 4期生） 《仆たちは 今 话し合うべきなんだ》 （冈田奈々・村山彩希）</td>
-<td>横山総监督相谈室-小畑优奈- 潜入系列： “だらしない爱し方”MV撮影编 SKE48矢作有纪奈的喜剧剧场</td><td><a href="http://www.bilibili.com/video/av15431884/">http://www.bilibili.com/video/av15431884/</a></td><td></td><td></td>
+<td colspan="2">横山総监督相谈室-小畑优奈- 潜入系列： “だらしない爱し方”MV撮影编 SKE48矢作有纪奈的喜剧剧场</td><td><a href="http://www.bilibili.com/video/av15431884/">http://www.bilibili.com/video/av15431884/</a></td><td></td>
 </tr>
 <tr>
 <td>166</td>
@@ -2508,7 +2508,7 @@
 <tr>
 <td>Remix</td>
 <td>180203</td>
-<td>Remix 第九弹:NGT48特集 潜入系列： 2单“世界はどこまで青空なのか?”MV撮影编</td><td><a href="http://www.bilibili.com/video/av19152603/">http://www.bilibili.com/video/av19152603/</a></td><td></td><td></td><td></td>
+<td colspan="3">Remix 第九弹:NGT48特集 潜入系列： 2单“世界はどこまで青空なのか?”MV撮影编</td><td><a href="http://www.bilibili.com/video/av19152603/">http://www.bilibili.com/video/av19152603/</a></td><td></td>
 </tr>
 <tr>
 <td>175</td>
