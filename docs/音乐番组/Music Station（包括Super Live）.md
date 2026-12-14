@@ -241,24 +241,24 @@
 | 110218 | AKB48 | 成为樱花树，聊关于毕业的回忆 | https://www.bilibili.com/video/BV1iN4y187kY/? |  |
 | 110401 | AKB48 | 为了谁+Heavy Rotation | https://www.bilibili.com/video/BV1714y1c7s2/?p=5 |  |
 | 110527 | AKB48 | Everyday、发箍 | https://www.bilibili.com/video/BV1k24y1u7kU/ |  |
-| 110610 | AKB48 | Everyday、发箍+少女たちよ | https://www.bilibili.com/video/BV1714y1c7s2/p=13 |  |
+| 110610 | AKB48 | Everyday、发箍+少女たちよ | https://www.bilibili.com/video/BV1714y1c7s2/?p=13 |  |
 | 110624 | 前田敦子 | Flower |  |  |
-| 110826 | AKB48 | 大声钻石+FlyingGet，岛优披露灵魂画伯特技，女王菜回忆韩国一日游 | https://www.bilibili.com/video/BV1714y1c7s2/p=16 |  |
+| 110826 | AKB48 | 大声钻石+FlyingGet，岛优披露灵魂画伯特技，女王菜回忆韩国一日游 | https://www.bilibili.com/video/BV1714y1c7s2/?p=16 |  |
 | 110916 | AKB48 | FlyingGet，25周年SP黑历史回顾 | http://www.bilibili.com/video/av47801507/ |  |
-| 111028 | AKB48 | Maybe是借口+风继续吹 | <https://www.bilibili.com/video/BV1714y1c7s2/p=21> |  |
+| 111028 | AKB48 | Maybe是借口+风继续吹 | <https://www.bilibili.com/video/BV1714y1c7s2/?p=21> |  |
 | 111209 | AKB48 | 高高在上的麻里子 | https://www.bilibili.com/video/BV1714y1c7s2/?p=27 |  |
 | 120217 | AKB48 | Give me five，展示各自爱宠以及情人节 | https://www.bilibili.com/video/BV1iT411X7RE/?p=2 |  |
 | 120302 | 渡边麻友 | 同步心跳 | https://www.bilibili.com/video/BV1nU4y1U7E5/?p=11 |  |
 | 120427 | 板野友美 | 给十年后的你 |  |  |
-| 120525 | AKB48 | 真夏のSounds good | https://www.bilibili.com/video/BV1iT411X7RE/p=7 |  |
+| 120525 | AKB48 | 真夏のSounds good | https://www.bilibili.com/video/BV1iT411X7RE/?p=7 |  |
 | 120622 | 前田敦子 | 你就是我，采访阿酱家乡的小学生 |  |  |
-| 120727 | 渡边麻友 | 大人Jelly Beans | https://www.bilibili.com/video/BV1nU4y1U7E5/p=13 |  |
-| 120817 | AKB48 | 前田敦子卒业特辑 飞翔+马尾+梦之河 | <https://www.bilibili.com/video/BV1iT411X7RE/p=14> |  |
-| 120831 | AKB48 | 格子花纹，实现东蛋梦想及阿酱毕业后的首次MS | https://www.bilibili.com/video/BV1iT411X7RE/p=18 |  |
-| 120907 | AKB48 | 格子花纹+First Rabbit，谈小嶋阳菜的天才 | https://www.bilibili.com/video/BV1iT411X7RE/p=19 | 初兔是P20 |
-| 121005 | AKB48 | UZA，同时期出道最畅销SP | https://www.bilibili.com/video/BV1iT411X7RE/p=23 |  |
-| 121109 | AKB48 | UZA+重力共鸣+talk | https://www.bilibili.com/video/BV1iT411X7RE/p=27 |  |
-| 121123 | 渡边麻友 | 发光体 | https://www.bilibili.com/video/BV1nU4y1U7E5/p=15 |  |
+| 120727 | 渡边麻友 | 大人Jelly Beans | https://www.bilibili.com/video/BV1nU4y1U7E5/?p=13 |  |
+| 120817 | AKB48 | 前田敦子卒业特辑 飞翔+马尾+梦之河 | <https://www.bilibili.com/video/BV1iT411X7RE/?p=14> |  |
+| 120831 | AKB48 | 格子花纹，实现东蛋梦想及阿酱毕业后的首次MS | https://www.bilibili.com/video/BV1iT411X7RE/?p=18 |  |
+| 120907 | AKB48 | 格子花纹+First Rabbit，谈小嶋阳菜的天才 | https://www.bilibili.com/video/BV1iT411X7RE/?p=19 | 初兔是P20 |
+| 121005 | AKB48 | UZA，同时期出道最畅销SP | https://www.bilibili.com/video/BV1iT411X7RE/?p=23 |  |
+| 121109 | AKB48 | UZA+重力共鸣+talk | https://www.bilibili.com/video/BV1iT411X7RE/?p=27 |  |
+| 121123 | 渡边麻友 | 发光体 | https://www.bilibili.com/video/BV1nU4y1U7E5/?p=15 |  |
 
 ------------------------------------------------------------------------
 
