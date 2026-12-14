@@ -420,8 +420,8 @@ MC（主持人）：中居正広、江角マキコ、AKB48
 <tr>
 <td>130827</td>
 <td>AKB48名曲メドレー 板野友美 卒业公演生中継</td>
-<td></td>
 <td><a href="http://www.bilibili.com/video/av33197034/">http://www.bilibili.com/video/av33197034/</a></td>
+<td>CUT</td>
 </tr>
 <tr>
 <td>130903</td>
