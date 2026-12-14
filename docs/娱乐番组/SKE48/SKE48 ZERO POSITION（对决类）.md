@@ -677,7 +677,7 @@
 <tr>
 <td>SP</td>
 <td>170805</td>
-<td>SKE48“意外にマンゴー”公演</td><td></td><td></td><td></td>
+<td colspan="2">SKE48“意外にマンゴー”公演</td><td></td><td></td>
 </tr>
 <tr>
 <td>62</td>
