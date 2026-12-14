@@ -32,7 +32,12 @@
 <tr>
 <td>第1届</td>
 <td>2009年</td>
-<td colspan="6">AKB48第13张单曲选拔总选举  | 赤坂BLITZ  | 户贺崎智信  | 前田敦子  | 借口而已maybe | <a href="https://www.bilibili.com/video/BV1oW411c733/?spm_id_from=333.1387.homepage.video_card.click">&lt;https://www.bilibili.com/video/BV1oW411c733/&gt;</a> “向神发誓，这是真的” | （东京都港区） | 茅野忍 | （1／3,489票） | | |</td>
+<td>AKB48第13张单曲选拔总选举<br>「向神发誓，这是真的」</td>
+<td>赤坂BLITZ<br>（东京都港区）</td>
+<td>户贺崎智信<br>茅野忍</td>
+<td>前田敦子<br>（1／3,489票）</td>
+<td>借口而已maybe</td>
+<td><a href="https://www.bilibili.com/video/BV1oW411c733/">https://www.bilibili.com/video/BV1oW411c733/</a></td>
 </tr>
 <tr>
 <td>第2届</td>
