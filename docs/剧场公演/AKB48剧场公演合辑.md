@@ -347,9 +347,15 @@
 <tr>
 <td rowspan="2">120827</td>
 <td rowspan="2">Team A</td>
-<td colspan="4" rowspan="2">6th“目撃者”公演 前田敦子毕业公演 | <a href="http://www.bilibili.com/video/av57598670?p=12">http://www.bilibili.com/video/av57598670?p=12</a> | | 本篇 | +————————————————–+———+—— | <a href="http://www.bilibili.com/video/av57598670?p=19">http://www.bilibili.com/video/av57598670?p=19</a> | | 特典</td>
+<td rowspan="2">6th“目撃者”公演 前田敦子毕业公演</td>
+<td><a href="http://www.bilibili.com/video/av57598670?p=12">http://www.bilibili.com/video/av57598670?p=12</a></td>
+<td></td>
+<td>本篇</td>
 </tr>
 <tr>
+<td><a href="http://www.bilibili.com/video/av57598670?p=19">http://www.bilibili.com/video/av57598670?p=19</a></td>
+<td></td>
+<td>特典</td>
 </tr>
 <tr>
 <td>120828</td>
