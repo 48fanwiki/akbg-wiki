@@ -584,9 +584,10 @@
 </ul></td>
 <td>-</td>
 <td>-</td>
-<td colspan="2"><ul>
-<li>潜入系列 特别篇 AKB48 重温时间 最佳曲目200 2014 “上午场”篇与“下午场”篇 | |</li>
+<td><ul>
+<li>潜入系列 特别篇 AKB48 重温时间 最佳曲目200 2014 “上午场”篇与“下午场”篇</li>
 </ul></td>
+<td></td>
 </tr>
 <tr>
 <td>EP29</td>
@@ -1312,10 +1313,11 @@
 </ul></td>
 <td>新喜剧三姊妹</td>
 <td>白间美瑠 渋谷凪咲 薮下柊</td>
-<td colspan="2"><ul>
-<li>潜入系列： SKE48単独公演 “AKB49〜恋爱禁止条例〜”编 | <a href="http://www.bilibili.com/video/av53282069/?p=26">http://www.bilibili.com/video/av53282069/?p=26</a> |</li>
-<li>AKB48 灾地访问 |</li>
+<td><ul>
+<li>潜入系列： SKE48単独公演 “AKB49〜恋爱禁止条例〜”编</li>
+<li>AKB48 灾地访问</li>
 </ul></td>
+<td><a href="http://www.bilibili.com/video/av53282069/?p=26">http://www.bilibili.com/video/av53282069/?p=26</a></td>
 </tr>
 <tr>
 <td>EP73</td>
@@ -1405,9 +1407,10 @@
 </ul></td>
 <td>乃木坂寿司</td>
 <td>生驹里奈 川村真洋 高山一実 松村沙友理</td>
-<td colspan="2"><ul>
-<li>潜入系列： 舞台剧“女子落”千秋楽 | <a href="http://www.bilibili.com/video/av2562442/">http://www.bilibili.com/video/av2562442/</a> | | |</li>
+<td><ul>
+<li>潜入系列： 舞台剧“女子落”千秋楽</li>
 </ul></td>
+<td><a href="http://www.bilibili.com/video/av2562442/">http://www.bilibili.com/video/av2562442/</a></td>
 </tr>
 <tr>
 <td>EP80</td>
@@ -1419,10 +1422,11 @@
 </ul></td>
 <td>新喜剧三姊妹</td>
 <td>白间美瑠 渋谷凪咲 薮下柊</td>
-<td colspan="2"><ul>
-<li>潜入系列： 舞台剧“马路须加学园” | <a href="http://www.bilibili.com/video/av53282069/?p=33">http://www.bilibili.com/video/av53282069/?p=33</a> |</li>
-<li>西野未姫舞蹈教室 |</li>
+<td><ul>
+<li>潜入系列： 舞台剧“马路须加学园”</li>
+<li>西野未姫舞蹈教室</li>
 </ul></td>
+<td><a href="http://www.bilibili.com/video/av53282069/?p=33">http://www.bilibili.com/video/av53282069/?p=33</a></td>
 </tr>
 <tr>
 <td>EP81</td>
@@ -1434,9 +1438,10 @@
 </ul></td>
 <td>横山荣业界老油条 最终回</td>
 <td>川栄李奈 小嶋真子 向井地美音 横山由依</td>
-<td colspan="2"><ul>
-<li>横山荣业界老油条“总集篇” | <a href="http://www.bilibili.com/video/av2723602/">http://www.bilibili.com/video/av2723602/</a> | |</li>
+<td><ul>
+<li>横山荣业界老油条“总集篇”</li>
 </ul></td>
+<td><a href="http://www.bilibili.com/video/av2723602/">http://www.bilibili.com/video/av2723602/</a></td>
 </tr>
 <tr>
 <td>EP82</td>
@@ -1607,10 +1612,11 @@
 </ul></td>
 <td>握手会</td>
 <td>伊豆田莉奈 岩田华怜 名取稚菜 镰田菜月 斉藤真木子 酒井萌衣</td>
-<td colspan="2"><ul>
-<li>西野未姫舞蹈教室 “LOVE修行” | <a href="http://www.bilibili.com/video/av53282069/?p=43">http://www.bilibili.com/video/av53282069/?p=43</a> |</li>
-<li>AKB48被灾地访问 岩手県山田町 |</li>
+<td><ul>
+<li>西野未姫舞蹈教室 “LOVE修行”</li>
+<li>AKB48被灾地访问 岩手県山田町</li>
 </ul></td>
+<td><a href="http://www.bilibili.com/video/av53282069/?p=43">http://www.bilibili.com/video/av53282069/?p=43</a></td>
 </tr>
 <tr>
 <td>EP94</td>
