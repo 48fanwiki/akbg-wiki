@@ -3822,15 +3822,21 @@
 <tr>
 <td>519</td>
 <td>181120</td>
-<td colspan="3" rowspan="3">女搞笑艺人NO.1大赛“THE W”成员参赛密着 | <a href="http://www.bilibili.com/video/av31234376/?p=46">http://www.bilibili.com/video/av31234376/?p=46</a> | | +————————————————+—— | <a href="http://www.bilibili.com/video/av31234376/?p=47">http://www.bilibili.com/video/av31234376/?p=47</a> | +————————————————+—— | <a href="http://www.bilibili.com/video/av31234376/?p=48">http://www.bilibili.com/video/av31234376/?p=48</a> |</td>
+<td rowspan="3">女搞笑艺人NO.1大赛“THE W”成员参赛密着</td>
+<td><a href="http://www.bilibili.com/video/av31234376/?p=46">http://www.bilibili.com/video/av31234376/?p=46</a></td>
+<td></td>
 </tr>
 <tr>
 <td>520</td>
 <td>181127</td>
+<td><a href="http://www.bilibili.com/video/av31234376/?p=47">http://www.bilibili.com/video/av31234376/?p=47</a></td>
+<td></td>
 </tr>
 <tr>
 <td>521</td>
 <td>181204</td>
+<td><a href="http://www.bilibili.com/video/av31234376/?p=48">http://www.bilibili.com/video/av31234376/?p=48</a></td>
+<td></td>
 </tr>
 <tr>
 <td>522</td>
