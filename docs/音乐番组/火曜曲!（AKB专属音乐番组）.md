@@ -275,29 +275,27 @@ MC（主持人）：中居正広、江角マキコ、AKB48
 <tbody>
 <tr>
 <td>130122</td>
-<td colspan="3"><center>
-<div class="line-block"><a href="http://www.bilibili.com/video/av1948393/?p=29">http://www.bilibili.com/video/av1948393/?p=29</a> | | |</div>
-“火曜曲! 2时间スペシャル” <strong>AKB48“So long !”、“ヘビーローテーション”</strong> <strong>SKE48“チョコの奴隶”</strong>ゴールデンボンバー“Dance My Generation”“女々しくて” 中岛美嘉“初恋”“LIFE” | | | | |
-</center>
-<pre><code>                                                                                                                                                                                                                                                                                                                                                                                       |                                               |</code></pre></td>
+<td><center>
+<p>“火曜曲! 2时间スペシャル” <strong>AKB48“So long !”、“ヘビーローテーション”</strong> <strong>SKE48“チョコの奴隶”</strong>ゴールデンボンバー“Dance My Generation”“女々しくて” 中岛美嘉“初恋”“LIFE”</p>
+</center></td>
+<td><a href="http://www.bilibili.com/video/av1948393/?p=29">http://www.bilibili.com/video/av1948393/?p=29</a></td>
+<td></td>
 </tr>
 <tr>
 <td>130205</td>
-<td colspan="3"><center>
-<div class="line-block"><a href="http://www.bilibili.com/video/av1948393/?p=30">http://www.bilibili.com/video/av1948393/?p=30</a> | | |</div>
-<strong>AKB48“真夏のSounds good !”</strong>Kis-My-Ft2“My Resistance -タシカナモノ-” THE ALFEE“Final Wars !” WORLD ORDER | | | | |
-</center>
-<pre><code>                                                                                                                                                                                                                                                                                                                                                                                       |                                               |
-                                                                                                                                                                                                                                                                                                                                                                                                |                                               |</code></pre>
-<p>　 | |</p></td>
+<td><center>
+<p><strong>AKB48“真夏のSounds good !”</strong>Kis-My-Ft2“My Resistance -タシカナモノ-” THE ALFEE“Final Wars !” WORLD ORDER</p>
+</center></td>
+<td><a href="http://www.bilibili.com/video/av1948393/?p=30">http://www.bilibili.com/video/av1948393/?p=30</a></td>
+<td></td>
 </tr>
 <tr>
 <td>130219</td>
-<td colspan="3"><center>
-<div class="line-block"><a href="http://www.bilibili.com/video/av1948393/?p=31">http://www.bilibili.com/video/av1948393/?p=31</a> | | |</div>
-AI“Story”“VOICE” <strong>AKB48“So long !”</strong> Every Little Thing“fragile”“ON AND ON” Kis-my-Ft2“My Resistance -タシカナモノ-”“运命Girl” 小林明子“恋におちて -Fall in love-” シャ乱Q“ズルい女”“シングルベッド” 铃木雅之“恋人” SMAP“オレンジ”“Mistake!” ソナーポケット“365日のラブストーリー。” TEE×May J.“ベイビー・アイラブユー” 藤田恵美“ひだまりの诗” May J.“ハナミズキ” | | | | |
-</center>
-<pre><code>                                                                                                                                                                                                                                                                                                                                                                                       |                                               |</code></pre></td>
+<td><center>
+<p>AI“Story”“VOICE” <strong>AKB48“So long !”</strong> Every Little Thing“fragile”“ON AND ON” Kis-my-Ft2“My Resistance -タシカナモノ-”“运命Girl” 小林明子“恋におちて -Fall in love-” シャ乱Q“ズルい女”“シングルベッド” 铃木雅之“恋人” SMAP“オレンジ”“Mistake!” ソナーポケット“365日のラブストーリー。” TEE×May J.“ベイビー・アイラブユー” 藤田恵美“ひだまりの诗” May J.“ハナミズキ”</p>
+</center></td>
+<td><a href="http://www.bilibili.com/video/av1948393/?p=31">http://www.bilibili.com/video/av1948393/?p=31</a></td>
+<td></td>
 </tr>
 <tr>
 <td>130226</td>
@@ -341,19 +339,19 @@ AI“Story”“VOICE” <strong>AKB48“So long !”</strong> Every Little Thin
 </tr>
 <tr>
 <td>130430</td>
-<td colspan="3"><center>
-<div class="line-block"><a href="http://www.bilibili.com/video/av11490477/">http://www.bilibili.com/video/av11490477/</a> | 生肉 | |</div>
-华原朋美“I'm proud”“I BELIEVE”“LOVE IS ALL MUSIC” “梦やぶれて -I DREAMED A DREAM-” <strong>AKB48“さよならクロール”</strong> | | | | |
-</center>
-<pre><code>                                                                                                                                                                                                                                                                                                                                                                                       |                                               |</code></pre></td>
+<td><center>
+<p>华原朋美“I'm proud”“I BELIEVE”“LOVE IS ALL MUSIC” “梦やぶれて -I DREAMED A DREAM-” <strong>AKB48“さよならクロール”</strong></p>
+</center></td>
+<td><a href="http://www.bilibili.com/video/av11490477/">http://www.bilibili.com/video/av11490477/</a></td>
+<td>生肉</td>
 </tr>
 <tr>
 <td>130507</td>
-<td colspan="3"><center>
-<div class="line-block"><a href="http://www.bilibili.com/video/av11443000/">http://www.bilibili.com/video/av11443000/</a> | 生肉 | |</div>
-菅原洋一“爱の讃歌” 夏川りみ“时の流れに身をまかせて” ゆず“REASON”“イロトリドリ” | | | | |
-</center>
-<pre><code>                                                                                                                                                                                                                                                                                                                                                                                       |                                               |</code></pre></td>
+<td><center>
+<p>菅原洋一“爱の讃歌” 夏川りみ“时の流れに身をまかせて” ゆず“REASON”“イロトリドリ”</p>
+</center></td>
+<td><a href="http://www.bilibili.com/video/av11443000/">http://www.bilibili.com/video/av11443000/</a></td>
+<td>生肉</td>
 </tr>
 <tr>
 <td>130514</td>
@@ -365,11 +363,11 @@ AI“Story”“VOICE” <strong>AKB48“So long !”</strong> Every Little Thin
 </tr>
 <tr>
 <td>130528</td>
-<td colspan="3"><center>
-<div class="line-block">” | <a href="http://www.bilibili.com/video/av11896525/">http://www.bilibili.com/video/av11896525/</a> | | |</div>
-<strong>AKB48“さよならクロール”</strong>郷ひろみ with AKB48“林檎杀人事件” SMAP“Joy |
-</center>
-<pre><code>                                 |                                           |</code></pre></td>
+<td><center>
+<p><strong>AKB48“さよならクロール”</strong>郷ひろみ with AKB48“林檎杀人事件” SMAP“Joy!!”</p>
+</center></td>
+<td><a href="http://www.bilibili.com/video/av11896525/">http://www.bilibili.com/video/av11896525/</a></td>
+<td>生肉</td>
 </tr>
 <tr>
 <td>130611</td>
