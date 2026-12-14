@@ -11,10 +11,10 @@
       <h2>💬 词条纠错与补链反馈</h2>
       <p class="akb-comments__hint">发现失效 B 站链接或遗漏场次？欢迎使用 GitHub 账号在下方留言补充。</p>
       <script src="https://giscus.app/client.js"
-        data-repo="{{ config.extra.giscus.repo }}"
-        data-repo-id="{{ config.extra.giscus.repo_id }}"
-        data-category="{{ config.extra.giscus.category | d('General') }}"
-        data-category-id="{{ config.extra.giscus.category_id }}"
+        data-repo="{{ config.extra.giscus.repo | e }}"
+        data-repo-id="{{ config.extra.giscus.repo_id | e }}"
+        data-category="{{ config.extra.giscus.category | d('General') | e }}"
+        data-category-id="{{ config.extra.giscus.category_id | e }}"
         data-mapping="pathname"
         data-strict="0"
         data-reactions-enabled="1"
@@ -37,7 +37,7 @@
     aria-modal="true"
     aria-label="全站中文检索"
     hidden
-    data-pagefind-base="{{ 'pagefind/' | url }}"
+    data-pagefind-base="{{ 'pagefind/' | url | e }}"
   >
     <div class="akb-search-modal__backdrop" data-close-search></div>
     <div class="akb-search-modal__panel">

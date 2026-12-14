@@ -11,15 +11,49 @@
   var pagefindLoadPromise = null;
   var fixedBundlePath = null;
 
+  function getSearchModal() {
+    var el = document.querySelector("body > #akb-search-modal");
+    if (!el || el.closest(".md-content")) return null;
+    return el;
+  }
+
+  function getSearchContainer() {
+    var modal = getSearchModal();
+    return modal ? modal.querySelector("#akb-pagefind-container") : null;
+  }
+
+  function isSafePagefindPath(path) {
+    return (
+      typeof path === "string" &&
+      !path.startsWith("//") &&
+      path.indexOf("\\") === -1 &&
+      /^\/(?:[^/\\]+\/)*pagefind\/$/.test(path)
+    );
+  }
+
   function resolveBundlePath() {
     if (fixedBundlePath) return fixedBundlePath;
-    var modal = document.getElementById("akb-search-modal");
-    if (!modal || !modal.dataset.pagefindBase) {
+    var modal = getSearchModal();
+    var rawBase = modal && modal.dataset ? (modal.dataset.pagefindBase || "").trim() : "";
+    if (
+      !rawBase ||
+      rawBase.startsWith("//") ||
+      rawBase.indexOf("://") !== -1 ||
+      rawBase.indexOf("\\") !== -1
+    ) {
       fixedBundlePath = "/pagefind/";
       return fixedBundlePath;
     }
     try {
-      fixedBundlePath = new URL(modal.dataset.pagefindBase, window.location.href).pathname;
+      var resolved = new URL(rawBase, window.location.href);
+      var sameOrigin =
+        resolved.origin === window.location.origin &&
+        (resolved.protocol === "https:" || resolved.protocol === "http:");
+      if (sameOrigin && isSafePagefindPath(resolved.pathname)) {
+        fixedBundlePath = resolved.pathname;
+      } else {
+        fixedBundlePath = "/pagefind/";
+      }
     } catch (e) {
       fixedBundlePath = "/pagefind/";
     }
@@ -28,8 +62,15 @@
 
   function enhanceLinks() {
     document.querySelectorAll(".md-content a[href]").forEach(function (link) {
-      var href = link.getAttribute("href") || "";
-      if (href.startsWith("#") || href.startsWith("javascript:") || href.startsWith("mailto:")) {
+      var href = (link.getAttribute("href") || "").trim();
+      var lowerHref = href.toLowerCase();
+      if (
+        lowerHref.startsWith("#") ||
+        lowerHref.startsWith("javascript:") ||
+        lowerHref.startsWith("vbscript:") ||
+        lowerHref.startsWith("data:") ||
+        lowerHref.startsWith("mailto:")
+      ) {
         return;
       }
       if (link.host && link.host !== window.location.host) {
@@ -80,7 +121,10 @@
     if (pagefindLoadPromise) return pagefindLoadPromise;
 
     var base = resolveBundlePath();
-    if (!document.getElementById("akb-pagefind-css")) {
+    if (!isSafePagefindPath(base)) {
+      base = "/pagefind/";
+    }
+    if (!document.head.querySelector("link#akb-pagefind-css")) {
       var link = document.createElement("link");
       link.id = "akb-pagefind-css";
       link.rel = "stylesheet";
@@ -89,7 +133,7 @@
     }
 
     pagefindLoadPromise = new Promise(function (resolve, reject) {
-      var existing = document.getElementById("akb-pagefind-js");
+      var existing = document.head.querySelector("script#akb-pagefind-js");
       if (existing) {
         if (typeof window.PagefindUI === "function") {
           resolve();
@@ -122,16 +166,26 @@
   }
 
   function showPagefindUnavailable(container) {
-    container.innerHTML =
-      '<p style="padding:1rem;font-size:0.75rem;opacity:0.8;">' +
-      "当前处于未索引的预览状态（<code>pagefind-ui.js</code> 尚未加载）。" +
-      "请使用 <code>mkdocs build</code> 或启动脚本构建后体验完整中文分词检索。" +
-      "</p>";
+    container.textContent = "";
+    var p = document.createElement("p");
+    p.style.padding = "1rem";
+    p.style.fontSize = "0.75rem";
+    p.style.opacity = "0.8";
+    p.appendChild(document.createTextNode("当前处于未索引的预览状态（"));
+    var code1 = document.createElement("code");
+    code1.textContent = "pagefind-ui.js";
+    p.appendChild(code1);
+    p.appendChild(document.createTextNode(" 尚未加载）。请使用 "));
+    var code2 = document.createElement("code");
+    code2.textContent = "mkdocs build";
+    p.appendChild(code2);
+    p.appendChild(document.createTextNode(" 或启动脚本构建后体验完整中文分词检索。"));
+    container.appendChild(p);
   }
 
   function initPagefindUI() {
     if (pagefindInitialized) return;
-    var container = document.getElementById("akb-pagefind-container");
+    var container = getSearchContainer();
     if (!container) return;
 
     if (typeof window.PagefindUI !== "function") {
@@ -139,9 +193,9 @@
       return;
     }
 
-    container.innerHTML = "";
+    container.textContent = "";
     new window.PagefindUI({
-      element: "#akb-pagefind-container",
+      element: container,
       bundlePath: resolveBundlePath(),
       showSubResults: true,
       showImages: false,
@@ -169,7 +223,7 @@
   }
 
   function openSearchModal() {
-    var modal = document.getElementById("akb-search-modal");
+    var modal = getSearchModal();
     if (!modal) return;
     modal.hidden = false;
     document.body.style.overflow = "hidden";
@@ -179,10 +233,15 @@
       return;
     }
 
-    var container = document.getElementById("akb-pagefind-container");
+    var container = getSearchContainer();
     if (container && typeof window.PagefindUI !== "function") {
-      container.innerHTML =
-        '<p style="padding:1rem;font-size:0.75rem;opacity:0.75;">正在加载中文搜索引擎...</p>';
+      container.textContent = "";
+      var loading = document.createElement("p");
+      loading.style.padding = "1rem";
+      loading.style.fontSize = "0.75rem";
+      loading.style.opacity = "0.75";
+      loading.textContent = "正在加载中文搜索引擎...";
+      container.appendChild(loading);
     }
 
     loadPagefindAssets()
@@ -196,7 +255,7 @@
   }
 
   function closeSearchModal() {
-    var modal = document.getElementById("akb-search-modal");
+    var modal = getSearchModal();
     if (!modal || modal.hidden) return;
     modal.hidden = true;
     document.body.style.overflow = "";
@@ -228,19 +287,25 @@
         return;
       }
       if (e.target.closest("[data-close-search]")) {
-        e.preventDefault();
-        closeSearchModal();
-        return;
+        var activeModal = getSearchModal();
+        if (activeModal && activeModal.contains(e.target)) {
+          e.preventDefault();
+          closeSearchModal();
+          return;
+        }
       }
       if (e.target.closest("#akb-pagefind-container a.pagefind-ui__result-link")) {
-        closeSearchModal();
+        var resultModal = getSearchModal();
+        if (resultModal && resultModal.contains(e.target)) {
+          closeSearchModal();
+        }
       }
     });
 
     document.addEventListener("keydown", function (e) {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
-        var modal = document.getElementById("akb-search-modal");
+        var modal = getSearchModal();
         if (modal && modal.hidden) {
           openSearchModal();
         } else {
@@ -275,7 +340,7 @@
     }
     window.__akbSakuraInitialized = true;
 
-    var canvas = document.getElementById("akb-sakura-canvas");
+    var canvas = document.querySelector("body > canvas#akb-sakura-canvas");
     if (!canvas) {
       canvas = document.createElement("canvas");
       canvas.id = "akb-sakura-canvas";

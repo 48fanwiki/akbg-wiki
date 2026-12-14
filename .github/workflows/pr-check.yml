@@ -5,6 +5,9 @@ on:
     branches:
       - main
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -30,6 +33,79 @@ jobs:
               sys.exit(1)
           print('Media & file-size check passed.')
           "
+
+      - name: Security scan docs for XSS, dangerous HTML, and DOM clobbering
+        run: |
+          python - << 'EOF'
+          import html, os, re, sys
+
+          dangerous_tag_re = re.compile(
+              r'<\s*/?\s*(?:script|iframe|object|embed|applet|form|input|button|textarea|select|meta|base|link|style|svg|math|template|frame|frameset|portal|audio|video|source)\b',
+              re.I,
+          )
+          event_attr_re = re.compile(r'(?<![a-zA-Z0-9_-])on[a-z]{2,24}\s*=', re.I)
+          srcdoc_re = re.compile(r'(?<![a-zA-Z0-9_-])srcdoc\s*=', re.I)
+          href_attr_re = re.compile(
+              r'(?:href|src|action|formaction|xlink:href|poster)\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))',
+              re.I,
+          )
+          md_proto_re = re.compile(r'\]\(\s*<?\s*(?:javascript|vbscript|data)\s*:', re.I)
+          clobber_re = re.compile(
+              r'(?:(?<![a-zA-Z0-9_-])(?:id|name)\s*=\s*["\']?\s*(?:akb-|__|currentScript\b|PagefindUI\b)|data-pagefind-[a-z0-9_-]*|data-md-component\b)',
+              re.I,
+          )
+          attr_list_danger_re = re.compile(
+              r'\{[^}\n]*(?:#akb-|#__|data-pagefind-|(?<![a-zA-Z0-9_-])on[a-z]{2,24}\s*=|(?:javascript|vbscript|data)\s*:)[^}\n]*\}',
+              re.I,
+          )
+          frontmatter_re = re.compile(r'\A---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|\Z)')
+          allowed_active_files = {'javascripts/custom.js', 'stylesheets/extra.css'}
+          disallowed_exts = {'.html', '.htm', '.svg', '.js', '.mjs', '.cjs', '.wasm', '.xhtml'}
+
+          violations = []
+          for root, _, files in os.walk('docs'):
+              for fn in files:
+                  p = os.path.join(root, fn)
+                  rel = os.path.relpath(p, 'docs').replace('\\', '/')
+                  ext = os.path.splitext(fn)[1].lower()
+                  if ext in disallowed_exts and rel not in allowed_active_files:
+                      violations.append((rel, 'disallowed-active-file', fn))
+                      continue
+                  if ext != '.md':
+                      continue
+                  with open(p, 'r', encoding='utf-8', errors='replace') as f:
+                      raw = f.read()
+                  fm = frontmatter_re.match(raw)
+                  if fm and re.search(r'[<>]|(?:javascript|vbscript|data)\s*:', fm.group(1), re.I):
+                      violations.append((rel, 'unsafe-frontmatter', fm.group(1)[:80]))
+                  unescaped = html.unescape(raw)
+                  for content in (raw, unescaped):
+                      for name, rx in (
+                          ('dangerous-tag', dangerous_tag_re),
+                          ('event-handler', event_attr_re),
+                          ('srcdoc', srcdoc_re),
+                          ('md-dangerous-protocol', md_proto_re),
+                          ('dom-clobbering', clobber_re),
+                          ('dangerous-attr-list', attr_list_danger_re),
+                      ):
+                          m = rx.search(content)
+                          if m:
+                              violations.append((rel, name, m.group(0)[:80]))
+                              break
+                      for m in href_attr_re.finditer(content):
+                          val = m.group(1) or m.group(2) or m.group(3) or ''
+                          norm = re.sub(r'[\x00-\x20]+', '', html.unescape(val)).lower()
+                          if norm.startswith(('javascript:', 'vbscript:', 'data:')):
+                              violations.append((rel, 'attr-dangerous-protocol', val[:80]))
+                              break
+
+          if violations:
+              print('ERROR: Unsafe HTML/XSS/DOM-clobbering patterns detected in docs/:')
+              for rel, kind, snippet in violations[:30]:
+                  print(f'  - [{kind}] {rel}: {snippet}')
+              sys.exit(1)
+          print('Docs XSS & DOM-clobbering security scan passed.')
+          EOF
 
       - name: Set up Python
         uses: actions/setup-python@v5

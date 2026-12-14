@@ -1,8 +1,10 @@
 # Cloudflare Pages 301 重定向规则
 # 旧版 MediaWiki 地址与历史根目录词条地址无损引导至新子目录
+# 安全说明：禁止使用 `/wiki/* /:splat` 拼接路径，避免构造 `//` 或 `/\` 协议相对开放重定向（CWE-601）
 
 /index.php / 301
-/wiki/* /:splat 301
+/wiki / 301
+/wiki/* / 301
 /%E5%B8%AE%E5%8A%A9.html /%E5%85%B3%E4%BA%8E/%E5%B8%AE%E5%8A%A9/ 301
 /%E6%BC%94%E5%94%B1%E4%BC%9A.html /%E6%BC%94%E5%94%B1%E4%BC%9A/AKB48%E6%BC%94%E5%94%B1%E4%BC%9A%E5%90%88%E8%BE%91/ 301
 

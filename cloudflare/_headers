@@ -1,9 +1,15 @@
 # Cloudflare Pages 边缘缓存与安全响应头
+# CSP 说明：script-src 禁用 unsafe-inline/unsafe-eval，仅允许同源脚本、Pagefind WASM 与
+# MkDocs Material 固定内联初始化脚本的 SHA-256 哈希（hooks/build_hooks.py 会在构建时基于
+# 纯主题模板 404.html 自动校验并同步至 site/_headers）。
+# 若未来在 mkdocs.yml 启用 Giscus 评论，需将 https://giscus.app 加入 script-src 与 frame-src。
 
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-/8wPdzX9q0NNJXyA5lzsLojXFpkeaXVxhbfkUOQaWy8=' 'sha256-/nhm8p50KJxvwWLggwJ1OF8Xgq5W/b3iKECITLASfOg=' 'sha256-0GFu787/AB2fAMyxux7Dp8eiOR0gFInKosPAeAkszqQ=' 'sha256-DrEMJJ29sL7vIloQzly+VUGMxKcBTMII+OfW7Y8AkG4=' 'sha256-apoQPHefCNWjxbCm+HzVDOAW4CSVWhY7VylQjgOFyfk=' 'sha256-exqRXrW/0laiImCrTE8a70vxyyY10FJVIppytLf/dbY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; worker-src 'self'; frame-src 'none'; frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self'
 
 # 静态样式与脚本长效缓存（文件名带 hash 的资源）
 /assets/*
