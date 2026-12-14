@@ -2379,7 +2379,7 @@
 <tr>
 <td>SP</td>
 <td>150102</td>
-<td colspan="3">新的战斗即将揭幕！“马路须加学园4”出演成员发表 | <a href="http://www.bilibili.com/video/av1861611/">http://www.bilibili.com/video/av1861611/</a> | - |</td>
+<td>新的战斗即将揭幕！“马路须加学园4”出演成员发表</td><td><a href="http://www.bilibili.com/video/av1861611/">http://www.bilibili.com/video/av1861611/</a></td><td>-</td>
 </tr>
 <tr>
 <td>EP321</td>
@@ -3394,7 +3394,7 @@
 <tr>
 <td>457</td>
 <td>170905</td>
-<td colspan="3">长久玲奈“娱乐之神”出演密著sp | <a href="http://www.bilibili.com/video/av40278134/?p=35">http://www.bilibili.com/video/av40278134/?p=35</a> | |</td>
+<td>长久玲奈“娱乐之神”出演密著sp</td><td><a href="http://www.bilibili.com/video/av40278134/?p=35">http://www.bilibili.com/video/av40278134/?p=35</a></td><td></td>
 </tr>
 <tr>
 <td>458</td>
@@ -3454,17 +3454,17 @@
 <tr>
 <td>466</td>
 <td>171107</td>
-<td colspan="3">综艺节目“我们这么吵真是抱歉”出演征选 | <a href="http://www.bilibili.com/video/av40278134/?p=44">http://www.bilibili.com/video/av40278134/?p=44</a> | |</td>
+<td>综艺节目“我们这么吵真是抱歉”出演征选</td><td><a href="http://www.bilibili.com/video/av40278134/?p=44">http://www.bilibili.com/video/av40278134/?p=44</a></td><td></td>
 </tr>
 <tr>
 <td>467</td>
 <td>171114</td>
-<td colspan="3">综艺节目“我们这么吵真是抱歉”落选者延长战 | <a href="http://www.bilibili.com/video/av40278134/?p=45">http://www.bilibili.com/video/av40278134/?p=45</a> | |</td>
+<td>综艺节目“我们这么吵真是抱歉”落选者延长战</td><td><a href="http://www.bilibili.com/video/av40278134/?p=45">http://www.bilibili.com/video/av40278134/?p=45</a></td><td></td>
 </tr>
 <tr>
 <td>468</td>
 <td>171121</td>
-<td colspan="3">女谐星NO.1决定战“THE W”挑战SP | <a href="http://www.bilibili.com/video/av40278134/?p=46">http://www.bilibili.com/video/av40278134/?p=46</a> | |</td>
+<td>女谐星NO.1决定战“THE W”挑战SP</td><td><a href="http://www.bilibili.com/video/av40278134/?p=46">http://www.bilibili.com/video/av40278134/?p=46</a></td><td></td>
 </tr>
 <tr>
 <td>469</td>
@@ -3822,15 +3822,21 @@
 <tr>
 <td>519</td>
 <td>181120</td>
-<td colspan="3" rowspan="3">女搞笑艺人NO.1大赛“THE W”成员参赛密着 | <a href="http://www.bilibili.com/video/av31234376/?p=46">http://www.bilibili.com/video/av31234376/?p=46</a> | | +————————————————+—— | <a href="http://www.bilibili.com/video/av31234376/?p=47">http://www.bilibili.com/video/av31234376/?p=47</a> | +————————————————+—— | <a href="http://www.bilibili.com/video/av31234376/?p=48">http://www.bilibili.com/video/av31234376/?p=48</a> |</td>
+<td rowspan="3">女搞笑艺人NO.1大赛“THE W”成员参赛密着</td>
+<td><a href="http://www.bilibili.com/video/av31234376/?p=46">http://www.bilibili.com/video/av31234376/?p=46</a></td>
+<td></td>
 </tr>
 <tr>
 <td>520</td>
 <td>181127</td>
+<td><a href="http://www.bilibili.com/video/av31234376/?p=47">http://www.bilibili.com/video/av31234376/?p=47</a></td>
+<td></td>
 </tr>
 <tr>
 <td>521</td>
 <td>181204</td>
+<td><a href="http://www.bilibili.com/video/av31234376/?p=48">http://www.bilibili.com/video/av31234376/?p=48</a></td>
+<td></td>
 </tr>
 <tr>
 <td>522</td>

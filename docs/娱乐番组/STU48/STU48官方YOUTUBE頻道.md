@@ -9,7 +9,7 @@
   | 集数 | 日期 | 简介 | 地址 | 备注 |
   |:---|:---|:---|:---|:---|
   | 01 | 200610 | 【始动】目指せ100万登录！STU48胜手に四国観光大使メンバーがYouTubeでガチメンバー会议 | https://www.bilibili.com/video/bv1Ez411i7ZZ | 生肉 |
-  | 02 | 200610 | 【爆笑】绝対に“はい”と言ってはいけないZOOM面接やってみた ht | tps://www.bilibili.com/video/BV1Ez411i7ZZ?p=2 生 | 肉 |
+  | 02 | 200610 | 【爆笑】绝対に“はい”と言ってはいけないZOOM面接やってみた | https://www.bilibili.com/video/BV1Ez411i7ZZ?p=2 | 生肉 |
   | 03 | 200617 | 【冲撃の展开】STU48でオンライン人狼してみたら结末がヤバかった！【ZOOM人狼】 | https://www.bilibili.com/video/BV1Ez411i7ZZ?p=3 | 生肉 |
   | 04 | 200620 | 【朝ごはん】一绪に食べよう！胜手に四国メンバーが好きな朝食作って集合してみた | https://www.bilibili.com/video/BV1Ez411i7ZZ?p=4 | 生肉 |
   | 05 | 200624 | 【正解率80%】このイラストの曲名がわかりますか？【AKB48】【クイズ】 | https://www.bilibili.com/video/BV1Ez411i7ZZ?p=5 | 生肉 |
@@ -24,7 +24,7 @@
   | 14 | 200919 | 【全部みかん味www】利きポンジュース 四国メンなら9种类余裕で违いわかる说 | https://www.bilibili.com/video/BV1Ez411i7ZZ?p=14 | 生肉 |
   | 15 | 200926 | 【ASMR】オレンジの四国の特产品【Eating Sounds】 | https://www.bilibili.com/video/BV1Ez411i7ZZ?p=15 | 生肉 |
   | 16 | 201003 | 【不正発覚！】利き柑橘类やったら难しすぎたwww | https://www.bilibili.com/video/BV1Ez411i7ZZ?p=16 | 生肉 |
-  | 17 | 201010 | 现役アイドルが、NiziU“Make you happy”を30分で覚えて踊ってみた！ ht | tps://www.bilibili.com/video/BV1Ez411i7ZZ?p=17 生 | 肉 |
+  | 17 | 201010 | 现役アイドルが、NiziU“Make you happy”を30分で覚えて踊ってみた！ | https://www.bilibili.com/video/BV1Ez411i7ZZ?p=17 | 生肉 |
   | 18 | 201017 | STU四国#19スキンケアルーティン | https://www.bilibili.com/video/BV1Ez411i7ZZ?p=18 | 生肉 |
   | 19 | 201024 | 【TOKYO DRIFT】STU48 胜手にSHIKOKU DRIFT FREESTYLE | https://www.bilibili.com/video/BV1Ez411i7ZZ?p=19 | 生肉 |
   | 20 | 201031 | からかい上手の中村さん | https://www.bilibili.com/video/BV1Ez411i7ZZ?p=20 | 生肉 |
@@ -33,5 +33,5 @@
 
 | 日期 | 内容 | 成员 | 地址 | 备注 |
 |:---|:---|:---|:---|:---|
-| 200317 | “桜の花びらたち”2020〜广岛交响乐团〜 ST | U48 ht | tp://www.bilibili.com/video/av97107489/ |  |
+| 200317 | “桜の花びらたち”2020〜广岛交响乐团〜 ST | U48 | http://www.bilibili.com/video/av97107489/ |  |
 | 200523 | 仆らの春夏秋冬〜#おうちでSTU ver.〜 | 2期生 |  | 生肉 |

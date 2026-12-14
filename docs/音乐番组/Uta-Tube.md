@@ -52,12 +52,12 @@
 <tr>
 <td>130114</td>
 <td>2012年SKE48红白歌合戦初単独出场SP</td>
-<td colspan="2">见 <a href="纪录片合辑#SKE48" title="纪录片区">纪录片区</a> | |</td>
+<td>见 <a href="纪录片合辑#SKE48" title="纪录片区">纪录片区</a></td><td></td>
 </tr>
 <tr>
 <td>140113</td>
 <td>2013年SKE48红白歌合戦完全密着</td>
-<td colspan="2">见 <a href="纪录片合辑#SKE48" title="纪录片区">纪录片区</a> | |</td>
+<td>见 <a href="纪录片合辑#SKE48" title="纪录片区">纪录片区</a></td><td></td>
 </tr>
 <tr>
 <td>140120</td>
@@ -96,7 +96,7 @@
 <tr>
 <td>150118</td>
 <td>2014年SKE48红白歌合戦密着SP</td>
-<td colspan="2">见 <a href="纪录片合辑#SKE48" title="纪录片区">纪录片区</a> | |</td>
+<td>见 <a href="纪录片合辑#SKE48" title="纪录片区">纪录片区</a></td><td></td>
 </tr>
 <tr>
 <td>150404</td>

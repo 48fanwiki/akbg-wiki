@@ -584,9 +584,10 @@
 </ul></td>
 <td>-</td>
 <td>-</td>
-<td colspan="2"><ul>
-<li>潜入系列 特别篇 AKB48 重温时间 最佳曲目200 2014 “上午场”篇与“下午场”篇 | |</li>
+<td><ul>
+<li>潜入系列 特别篇 AKB48 重温时间 最佳曲目200 2014 “上午场”篇与“下午场”篇</li>
 </ul></td>
+<td></td>
 </tr>
 <tr>
 <td>EP29</td>
@@ -1312,10 +1313,11 @@
 </ul></td>
 <td>新喜剧三姊妹</td>
 <td>白间美瑠 渋谷凪咲 薮下柊</td>
-<td colspan="2"><ul>
-<li>潜入系列： SKE48単独公演 “AKB49〜恋爱禁止条例〜”编 | <a href="http://www.bilibili.com/video/av53282069/?p=26">http://www.bilibili.com/video/av53282069/?p=26</a> |</li>
-<li>AKB48 灾地访问 |</li>
+<td><ul>
+<li>潜入系列： SKE48単独公演 “AKB49〜恋爱禁止条例〜”编</li>
+<li>AKB48 灾地访问</li>
 </ul></td>
+<td><a href="http://www.bilibili.com/video/av53282069/?p=26">http://www.bilibili.com/video/av53282069/?p=26</a></td>
 </tr>
 <tr>
 <td>EP73</td>
@@ -1405,9 +1407,10 @@
 </ul></td>
 <td>乃木坂寿司</td>
 <td>生驹里奈 川村真洋 高山一実 松村沙友理</td>
-<td colspan="2"><ul>
-<li>潜入系列： 舞台剧“女子落”千秋楽 | <a href="http://www.bilibili.com/video/av2562442/">http://www.bilibili.com/video/av2562442/</a> | | |</li>
+<td><ul>
+<li>潜入系列： 舞台剧“女子落”千秋楽</li>
 </ul></td>
+<td><a href="http://www.bilibili.com/video/av2562442/">http://www.bilibili.com/video/av2562442/</a></td>
 </tr>
 <tr>
 <td>EP80</td>
@@ -1419,10 +1422,11 @@
 </ul></td>
 <td>新喜剧三姊妹</td>
 <td>白间美瑠 渋谷凪咲 薮下柊</td>
-<td colspan="2"><ul>
-<li>潜入系列： 舞台剧“马路须加学园” | <a href="http://www.bilibili.com/video/av53282069/?p=33">http://www.bilibili.com/video/av53282069/?p=33</a> |</li>
-<li>西野未姫舞蹈教室 |</li>
+<td><ul>
+<li>潜入系列： 舞台剧“马路须加学园”</li>
+<li>西野未姫舞蹈教室</li>
 </ul></td>
+<td><a href="http://www.bilibili.com/video/av53282069/?p=33">http://www.bilibili.com/video/av53282069/?p=33</a></td>
 </tr>
 <tr>
 <td>EP81</td>
@@ -1434,9 +1438,10 @@
 </ul></td>
 <td>横山荣业界老油条 最终回</td>
 <td>川栄李奈 小嶋真子 向井地美音 横山由依</td>
-<td colspan="2"><ul>
-<li>横山荣业界老油条“总集篇” | <a href="http://www.bilibili.com/video/av2723602/">http://www.bilibili.com/video/av2723602/</a> | |</li>
+<td><ul>
+<li>横山荣业界老油条“总集篇”</li>
 </ul></td>
+<td><a href="http://www.bilibili.com/video/av2723602/">http://www.bilibili.com/video/av2723602/</a></td>
 </tr>
 <tr>
 <td>EP82</td>
@@ -1607,10 +1612,11 @@
 </ul></td>
 <td>握手会</td>
 <td>伊豆田莉奈 岩田华怜 名取稚菜 镰田菜月 斉藤真木子 酒井萌衣</td>
-<td colspan="2"><ul>
-<li>西野未姫舞蹈教室 “LOVE修行” | <a href="http://www.bilibili.com/video/av53282069/?p=43">http://www.bilibili.com/video/av53282069/?p=43</a> |</li>
-<li>AKB48被灾地访问 岩手県山田町 |</li>
+<td><ul>
+<li>西野未姫舞蹈教室 “LOVE修行”</li>
+<li>AKB48被灾地访问 岩手県山田町</li>
 </ul></td>
+<td><a href="http://www.bilibili.com/video/av53282069/?p=43">http://www.bilibili.com/video/av53282069/?p=43</a></td>
 </tr>
 <tr>
 <td>EP94</td>
@@ -1724,7 +1730,7 @@
 <tr>
 <td>100</td>
 <td>160116</td>
-<td colspan="6">放送100回记念名场面发表 总监督说教部屋：木﨑ゆりあ 潜入系列：舞台剧“DNA-SHARAKU” | <a href="http://www.bilibili.com/video/av3622674/">http://www.bilibili.com/video/av3622674/</a> | |</td>
+<td colspan="4">放送100回记念名场面发表 总监督说教部屋：木﨑ゆりあ 潜入系列：舞台剧“DNA-SHARAKU”</td><td><a href="http://www.bilibili.com/video/av3622674/">http://www.bilibili.com/video/av3622674/</a></td><td></td>
 </tr>
 <tr>
 <td>SP</td>
@@ -1740,7 +1746,7 @@
 <td>101</td>
 <td>160123</td>
 <td>《黑天使》 (高城亜树、藤田奈那 藤江れいな) 《右足证据》 (藤田奈那)</td>
-<td colspan="5">总监督说教部屋：藤田奈那 潜入系列：“右足证据”MV拍摄 | 零食小分队 | 藤田奈那 前田亜美 武藤十梦 古畑奈和 | <a href="http://www.bilibili.com/video/av3747050/">http://www.bilibili.com/video/av3747050/</a> | |</td>
+<td>总监督说教部屋：藤田奈那 潜入系列：“右足证据”MV拍摄</td><td>零食小分队</td><td>藤田奈那 前田亜美 武藤十梦 古畑奈和</td><td><a href="http://www.bilibili.com/video/av3747050/">http://www.bilibili.com/video/av3747050/</a></td><td></td>
 </tr>
 <tr>
 <td>102</td>
@@ -1804,7 +1810,7 @@
 <td>108</td>
 <td>160402</td>
 <td>《chicken line》 (SKE48)</td>
-<td colspan="5">潜入系列：Team A 新公演 “Maxとき315号”摄影篇 AKB48 灾地访问 | <a href="http://www.bilibili.com/video/av4278635/">http://www.bilibili.com/video/av4278635/</a> | |</td>
+<td colspan="3">潜入系列：Team A 新公演 “Maxとき315号”摄影篇 AKB48 灾地访问</td><td><a href="http://www.bilibili.com/video/av4278635/">http://www.bilibili.com/video/av4278635/</a></td><td></td>
 </tr>
 <tr>
 <td>109</td>
@@ -1828,7 +1834,7 @@
 <td>111</td>
 <td>160423</td>
 <td>《轻咬少女》 (NMB48) 《一生能与多少人相遇》 (Team8)</td>
-<td colspan="5">潜入系列：高桥南毕业演唱会 渡辺麻友&amp;N响“365日の纸飞行机” | 业界老油条 | 小嶋真子 高桥朱里 向井地美音 横山由依 | <a href="http://www.bilibili.com/video/av40279764/?p=15">http://www.bilibili.com/video/av40279764/?p=15</a> | |</td>
+<td>潜入系列：高桥南毕业演唱会 渡辺麻友&amp;N响“365日の纸飞行机”</td><td>业界老油条</td><td>小嶋真子 高桥朱里 向井地美音 横山由依</td><td><a href="http://www.bilibili.com/video/av40279764/?p=15">http://www.bilibili.com/video/av40279764/?p=15</a></td><td></td>
 </tr>
 <tr>
 <td>112</td>
@@ -1966,7 +1972,7 @@
 <td>125</td>
 <td>160910</td>
 <td>《LOVE TRIP》 《恋爱禁止条例》 (峰岸みなみ 宫崎美穂、横山由依) 《ハートの独占権》 (上西恵、吉田朱里)</td>
-<td colspan="5">潜入系列：舞台剧“马路须加学园” | 三只小猪 | 佐藤刊 清水麻璃亜 山田菜々美 | <a href="http://www.bilibili.com/video/av7037038/">http://www.bilibili.com/video/av7037038/</a> | |</td>
+<td>潜入系列：舞台剧“马路须加学园”</td><td>三只小猪</td><td>佐藤刊 清水麻璃亜 山田菜々美</td><td><a href="http://www.bilibili.com/video/av7037038/">http://www.bilibili.com/video/av7037038/</a></td><td></td>
 </tr>
 <tr>
 <td>126</td>
@@ -2164,7 +2170,7 @@
 <td>143</td>
 <td>170304</td>
 <td>《思春期のアドレナリン》 （チーム8） 《窗际LOVER》 （ネクストポジション）</td>
-<td colspan="4">日本全国家乡讲座: (横山结衣) 潜入系列： NGT48“十日町雪まつり” | 辛德瑞拉: 大场美奈 北川绫巴 须田亜香里 | <a href="http://www.bilibili.com/video/av9002658/">http://www.bilibili.com/video/av9002658/</a> | |</td>
+<td>日本全国家乡讲座: (横山结衣) 潜入系列： NGT48“十日町雪まつり”</td><td>辛德瑞拉: 大场美奈 北川绫巴 须田亜香里</td><td><a href="http://www.bilibili.com/video/av9002658/">http://www.bilibili.com/video/av9002658/</a></td><td></td>
 </tr>
 <tr>
 <td>144</td>
@@ -2245,7 +2251,7 @@
 <td>152</td>
 <td>170520</td>
 <td>《LOVE修行》（8）</td>
-<td colspan="4">潜入系列： NMB48“谁かのために”活动 NGT48“青春时计”MV撮影编 | | |</td>
+<td>潜入系列： NMB48“谁かのために”活动 NGT48“青春时计”MV撮影编</td><td></td><td></td><td></td>
 </tr>
 <tr>
 <td>Remix</td>
@@ -2377,7 +2383,7 @@
 <td>165</td>
 <td>171014</td>
 <td>《さくらんぼを结べるか?》 （HKT48 4期生） 《仆たちは 今 话し合うべきなんだ》 （冈田奈々・村山彩希）</td>
-<td colspan="4">横山総监督相谈室-小畑优奈- 潜入系列： “だらしない爱し方”MV撮影编 SKE48矢作有纪奈的喜剧剧场 | <a href="http://www.bilibili.com/video/av15431884/">http://www.bilibili.com/video/av15431884/</a> | |</td>
+<td colspan="2">横山総监督相谈室-小畑优奈- 潜入系列： “だらしない爱し方”MV撮影编 SKE48矢作有纪奈的喜剧剧场</td><td><a href="http://www.bilibili.com/video/av15431884/">http://www.bilibili.com/video/av15431884/</a></td><td></td>
 </tr>
 <tr>
 <td>166</td>
@@ -2488,7 +2494,7 @@
 <td>173</td>
 <td>180120</td>
 <td>《それでも歩いてる》 （けやき坂46） 《沈黙した恋人よ》 （りまちゃんちっく） 《永远の白线》 （けやき坂46） 《NO WAR in the future》 （けやき坂46）</td>
-<td colspan="4">潜入系列： “平假名全国巡回-FINAL! 千秋楽” | | <a href="http://www.bilibili.com/video/av18581387/">http://www.bilibili.com/video/av18581387/</a> | |</td>
+<td>潜入系列： “平假名全国巡回-FINAL! 千秋楽”</td><td></td><td><a href="http://www.bilibili.com/video/av18581387/">http://www.bilibili.com/video/av18581387/</a></td><td></td>
 </tr>
 <tr>
 <td>174</td>
@@ -2502,7 +2508,7 @@
 <tr>
 <td>Remix</td>
 <td>180203</td>
-<td colspan="5">Remix 第九弹:NGT48特集 潜入系列： 2单“世界はどこまで青空なのか?”MV撮影编 | <a href="http://www.bilibili.com/video/av19152603/">http://www.bilibili.com/video/av19152603/</a> | |</td>
+<td colspan="3">Remix 第九弹:NGT48特集 潜入系列： 2单“世界はどこまで青空なのか?”MV撮影编</td><td><a href="http://www.bilibili.com/video/av19152603/">http://www.bilibili.com/video/av19152603/</a></td><td></td>
 </tr>
 <tr>
 <td>175</td>
@@ -2517,7 +2523,7 @@
 <td>176</td>
 <td>180217</td>
 <td>《いつかできるから今日できる》 《自惚れビーチ》 《その女》 (乃木坂46)</td>
-<td colspan="4">潜入系列： “3期生舞台剧 见杀し姫”编 乃木坂46 2018年成人式 | | <a href="http://www.bilibili.com/video/av19762481/">http://www.bilibili.com/video/av19762481/</a> | |</td>
+<td>潜入系列： “3期生舞台剧 见杀し姫”编 乃木坂46 2018年成人式</td><td></td><td><a href="http://www.bilibili.com/video/av19762481/">http://www.bilibili.com/video/av19762481/</a></td><td></td>
 </tr>
 <tr>
 <td>177</td>
@@ -2539,7 +2545,7 @@
 <td>178</td>
 <td>180310</td>
 <td>《ナニカガイル》 （NGT48） 《Maxとき315号(钢琴独奏版)》 （高仓萌香） 《制服レジスタンス》 （矶贝花音・门胁実优菜・藤原あずさ）</td>
-<td colspan="4">横道侑里全力舞蹈教室 潜入系列： “STU48瀬戸内7県巡演广岛”篇 | 樱花绽放: 冨吉明日香 朝长美桜 渕上舞 宫胁咲良 | <a href="http://www.bilibili.com/video/av31353213/">http://www.bilibili.com/video/av31353213/</a> | |</td>
+<td>横道侑里全力舞蹈教室 潜入系列： “STU48瀬戸内7県巡演广岛”篇</td><td>樱花绽放: 冨吉明日香 朝长美桜 渕上舞 宫胁咲良</td><td><a href="http://www.bilibili.com/video/av31353213/">http://www.bilibili.com/video/av31353213/</a></td><td></td>
 </tr>
 <tr>
 <td>179</td>
@@ -2575,7 +2581,7 @@
 <td>181</td>
 <td>180408</td>
 <td>《春はどこから来るのか?》 （NGT48） 《涙の表面张力》 （冈田奈々・小嶋真子・高桥朱里・向井地美音) 《寡黙な月》 （市野成美・江笼裕奈）</td>
-<td colspan="4">横山総监督相谈室-仓野尾成美- 潜入系列： 坂道AKB“国境のない时代”MV撮影编 | | <a href="http://www.bilibili.com/video/av23347890/">http://www.bilibili.com/video/av23347890/</a> | |</td>
+<td>横山総监督相谈室-仓野尾成美- 潜入系列： 坂道AKB“国境のない时代”MV撮影编</td><td></td><td><a href="http://www.bilibili.com/video/av23347890/">http://www.bilibili.com/video/av23347890/</a></td><td></td>
 </tr>
 <tr>
 <td>182</td>
@@ -2606,7 +2612,7 @@
 <td>184</td>
 <td>180506</td>
 <td>《シンクロニシティ》 （乃木坂46） 《Against》 （乃木坂46 1期生）</td>
-<td colspan="4">特别谈话-生驹里奈、桜井玲香- 潜入系列： “生驹里奈毕业演唱会”篇 | | <a href="http://www.bilibili.com/video/av23222732/">http://www.bilibili.com/video/av23222732/</a> | |</td>
+<td>特别谈话-生驹里奈、桜井玲香- 潜入系列： “生驹里奈毕业演唱会”篇</td><td></td><td><a href="http://www.bilibili.com/video/av23222732/">http://www.bilibili.com/video/av23222732/</a></td><td></td>
 </tr>
 <tr>
 <td>185</td>
@@ -2667,7 +2673,7 @@
 <td>189</td>
 <td>180624</td>
 <td>《期待していない自分》 （けやき坂46） 《イマニミテイロ》 （けやき坂46 1期生） 《半分の记忆》 （けやき坂46 2期生） 《ひらがなで恋したい》 （けやき坂46）</td>
-<td colspan="4">潜入系列： “けやき坂46 2期生 おもてなし会”编 “けやき坂46‘走り出す瞬间’ツアー2018”编 | | <a href="http://www.bilibili.com/video/av25644328/">http://www.bilibili.com/video/av25644328/</a> | |</td>
+<td>潜入系列： “けやき坂46 2期生 おもてなし会”编 “けやき坂46‘走り出す瞬间’ツアー2018”编</td><td></td><td><a href="http://www.bilibili.com/video/av25644328/">http://www.bilibili.com/video/av25644328/</a></td><td></td>
 </tr>
 <tr>
 <td>190</td>
@@ -2932,7 +2938,7 @@
 <td>211</td>
 <td>190217</td>
 <td>《风を待つ》 （STU48） 《制服レジスタンス》 （小嶋真子 安田叶 横山结衣）</td>
-<td colspan="4">潜入系列： STU48“出航”MV撮影 日本全国家乡讲座-行天优莉奈- | 池水选抜: 太田奈绪 大家志津香 加藤玲奈 込山榛香 佐々木优佳里 西川怜 峰岸みなみ 谷口めぐ 山边歩梦 | <a href="http://www.bilibili.com/video/av44627404/">http://www.bilibili.com/video/av44627404/</a> | |</td>
+<td>潜入系列： STU48“出航”MV撮影 日本全国家乡讲座-行天优莉奈-</td><td>池水选抜: 太田奈绪 大家志津香 加藤玲奈 込山榛香 佐々木优佳里 西川怜 峰岸みなみ 谷口めぐ 山边歩梦</td><td><a href="http://www.bilibili.com/video/av44627404/">http://www.bilibili.com/video/av44627404/</a></td><td></td>
 </tr>
 <tr>
 <td>212</td>
@@ -2956,7 +2962,7 @@
 <td>214</td>
 <td>190310</td>
 <td>《ピンク色の世界》 （NMB48）</td>
-<td colspan="4">山根凉羽的美术馆-村山彩希- 潜入系列：坂道AKB“初恋ドア”MV撮影编 | 天使与悪魔： 梅山恋和 太田梦莉 川上礼奈 渋谷凪咲 谷川爱梨 山本彩加 吉田朱里 | <a href="http://www.bilibili.com/video/av46778867/">http://www.bilibili.com/video/av46778867/</a> | |</td>
+<td>山根凉羽的美术馆-村山彩希- 潜入系列：坂道AKB“初恋ドア”MV撮影编</td><td>天使与悪魔： 梅山恋和 太田梦莉 川上礼奈 渋谷凪咲 谷川爱梨 山本彩加 吉田朱里</td><td><a href="http://www.bilibili.com/video/av46778867/">http://www.bilibili.com/video/av46778867/</a></td><td></td>
 </tr>
 <tr>
 <td>215</td>

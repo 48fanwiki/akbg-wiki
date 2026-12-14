@@ -35,7 +35,7 @@
 <tr>
 <td>070520</td>
 <td>AKB48</td>
-<td colspan="3">柱の会限定“戸贺崎杀人事件” | <a href="http://www.bilibili.com/video/av17059109/">http://www.bilibili.com/video/av17059109/</a> | 全合集 |</td>
+<td>柱の会限定“戸贺崎杀人事件”</td><td><a href="http://www.bilibili.com/video/av17059109/">http://www.bilibili.com/video/av17059109/</a></td><td>全合集</td>
 </tr>
 <tr>
 <td>071208</td>
@@ -160,7 +160,7 @@
 <tr>
 <td>170723</td>
 <td>村山彩希 冈田奈奈</td>
-<td colspan="3">握手会浴衣祭“手推手相扑” | <a href="http://www.bilibili.com/video/av37061682/?p=3">http://www.bilibili.com/video/av37061682/?p=3</a> | |</td>
+<td>握手会浴衣祭“手推手相扑”</td><td><a href="http://www.bilibili.com/video/av37061682/?p=3">http://www.bilibili.com/video/av37061682/?p=3</a></td><td></td>
 </tr>
 <tr>
 <td>171119</td>

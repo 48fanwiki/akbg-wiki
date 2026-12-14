@@ -15,4 +15,4 @@
 | 04 | 160413 | 慢镜头视频 | 二村春香、宫前杏実、熊崎晴香 | http://www.bilibili.com/video/av20758812/ | 生肉 |
 | 05 | 160530 | 阿斯汤加瑜伽 | 惣田纱莉渚、古畑奈和、木本花音 | http://www.bilibili.com/video/av20724501/ | 生肉 |
 | SP | 160624 | 柴田阿弥 宣布毕业 | 柴田阿弥 | http://www.bilibili.com/video/av5084690/ | 生肉 |
-| 06 | 160720 | 自拍软件“SNOW” 东 | 李苑、宫前杏実、谷真理佳 ht | tp://www.bilibili.com/video/av5424098/ 生 | 肉 |
+| 06 | 160720 | 自拍软件“SNOW” | 东李苑、宫前杏実、谷真理佳 | http://www.bilibili.com/video/av5424098/ | 生肉 |

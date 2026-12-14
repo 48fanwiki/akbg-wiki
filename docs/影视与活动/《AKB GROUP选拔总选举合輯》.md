@@ -32,44 +32,94 @@
 <tr>
 <td>第1届</td>
 <td>2009年</td>
-<td colspan="6">AKB48第13张单曲选拔总选举  | 赤坂BLITZ  | 户贺崎智信  | 前田敦子  | 借口而已maybe | <a href="https://www.bilibili.com/video/BV1oW411c733/?spm_id_from=333.1387.homepage.video_card.click">&lt;https://www.bilibili.com/video/BV1oW411c733/&gt;</a> “向神发誓，这是真的” | （东京都港区） | 茅野忍 | （1／3,489票） | | |</td>
+<td>AKB48第13张单曲选拔总选举<br>「向神发誓，这是真的」</td>
+<td>赤坂BLITZ<br>（东京都港区）</td>
+<td>户贺崎智信<br>茅野忍</td>
+<td>前田敦子<br>（1／3,489票）</td>
+<td>借口而已maybe</td>
+<td><a href="https://www.bilibili.com/video/BV1oW411c733/">https://www.bilibili.com/video/BV1oW411c733/</a></td>
 </tr>
 <tr>
 <td>第2届</td>
 <td>2010年</td>
-<td colspan="6" rowspan="9">AKB48第17张单曲选拔总选举  | JCB HALL  | 德光和夫 | 大岛优子  | 无限重播 | <a href="https://www.bilibili.com/video/BV1oW411c733?spm_id_from=333.788.videopod.episodes&amp;vd_source=c676ec629af0a6d946f9df1a4d677369&amp;p=2" class="uri">https://www.bilibili.com/video/BV1oW411c733?spm_id_from=333.788.videopod.episodes&amp;vd_source=c676ec629af0a6d946f9df1a4d677369&amp;p=2</a> “向母亲发誓，这是真的” | （东京都文京区） | | （1／31,448票） | | | ——————————–+—————————+ +———————-+———————-+———————————————————————————————————————————————– AKB48第22张单曲选拔总选举  | 日本武道馆  | | 前田敦子  | 飞翔入手 | <a href="https://www.bilibili.com/video/BV1oW411c733?spm_id_from=333.788.videopod.episodes&amp;vd_source=c676ec629af0a6d946f9df1a4d677369&amp;p=3" class="uri">https://www.bilibili.com/video/BV1oW411c733?spm_id_from=333.788.videopod.episodes&amp;vd_source=c676ec629af0a6d946f9df1a4d677369&amp;p=3</a> “今年也是来真的” | （东京都千代田区） | | （2／139,892票） | | | ——————————–+—————————+ +———————-+———————-+———————————————————————————————————————————————– AKB48第27张单曲选拔总选举  | 日本武道馆  | | 大岛优子  | 格子花纹 | ～由歌迷选择的64个议席～ | （东京都千代田区） | | （2／108,837票） | | ——————————–+—————————+ +———————-+———————-+———————————————————————————————————————————————– AKB48第32张单曲选拔总选举  | 日产体育场  | | 指原莉乃  | 恋爱幸运饼干 | <a href="https://www.bilibili.com/video/BV15C4y1p7tX" class="uri">https://www.bilibili.com/video/BV15C4y1p7tX</a>富士台直播版 <a href="https://www.bilibili.com/video/BV1tY411A7Zf/" class="uri">https://www.bilibili.com/video/BV1tY411A7Zf/</a> ～一个人是看不见梦想的～ | （神奈川县横滨市港北区） | | （1／150,570票） | | ——————————–+—————————+ +———————-+———————-+———————————————————————————————————————————————– AKB48第37张单曲选拔总选举  | 味之素体育场  | | 渡边麻友  | 心意告示牌 | 梦的现在地～对手在哪里？～ | （东京都调布市） | | （1／159,854票） | | ——————————–+—————————+ +———————-+———————-+———————————————————————————————————————————————– AKB48第41张单曲选拔总选举  | 福冈Yahuoku!巨蛋  | | 指原莉乃  | Halloween Night | <a href="https://www.bilibili.com/video/BV1wt4y1S7PE" class="uri">https://www.bilibili.com/video/BV1wt4y1S7PE</a> ～无法预测顺位，大波澜的一夜～ | （福冈县福冈市中央区） | | （2／194,049票） | | ——————————–+—————————+ +———————-+———————-+———————————————————————————————————————————————– AKB48第45张单曲选拔总选举  |   | | 指原莉乃  | LOVE TRIP | ～我们该跟随着谁前进？～ | （新潟县新潟市中央区） | | （3／243,011票） | | ——————————–+—————————+ +———————-+———————-+———————————————————————————————————————————————– AKB48第49张单曲选拔总选举  | 丰见城市立中央公民馆<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> | | 指原莉乃  | #就是喜欢你 | <a href="https://www.bilibili.com/video/BV1N7411F72c" class="uri">https://www.bilibili.com/video/BV1N7411F72c</a> ～先来战斗吧！故事由此开始～ | （冲绳县丰见城市） | | （4／246,376票） | | ——————————–+—————————+ +———————-+———————-+———————————————————————————————————————————————– AKB48第53张单曲世界选拔总选举 | 名古屋巨蛋  | | 松井珠理奈  | 伤感列车 | 上 <a href="https://www.bilibili.com/video/BV1z5411t7Jw/" class="uri">https://www.bilibili.com/video/BV1z5411t7Jw/</a> 下 <a href="https://www.bilibili.com/video/BV1z5411t7Jw?p=2" class="uri">https://www.bilibili.com/video/BV1z5411t7Jw?p=2</a> ～谁是世界的Center?～ | （爱知县名古屋市东区） | | （1／194,453票） | |</td>
+<td>AKB48第17张单曲选拔总选举<br>“向母亲发誓，这是真的”</td>
+<td>JCB HALL<br>（东京都文京区）</td>
+<td rowspan="9">德光和夫</td>
+<td>大岛优子<br>（1／31,448票）</td>
+<td>无限重播</td>
+<td><a href="https://www.bilibili.com/video/BV1oW411c733?p=2">https://www.bilibili.com/video/BV1oW411c733?p=2</a></td>
 </tr>
 <tr>
 <td>第3届</td>
 <td>2011年</td>
+<td>AKB48第22张单曲选拔总选举<br>“今年也是来真的”</td>
+<td>日本武道馆<br>（东京都千代田区）</td>
+<td>前田敦子<br>（2／139,892票）</td>
+<td>飞翔入手</td>
+<td><a href="https://www.bilibili.com/video/BV1oW411c733?p=3">https://www.bilibili.com/video/BV1oW411c733?p=3</a></td>
 </tr>
 <tr>
 <td>第4届</td>
 <td>2012年</td>
+<td>AKB48第27张单曲选拔总选举<br>～由歌迷选择的64个议席～</td>
+<td>日本武道馆<br>（东京都千代田区）</td>
+<td>大岛优子<br>（2／108,837票）</td>
+<td>格子花纹</td>
+<td></td>
 </tr>
 <tr>
 <td>第5届</td>
 <td>2013年</td>
+<td>AKB48第32张单曲选拔总选举<br>～一个人是看不见梦想的～</td>
+<td>日产体育场<br>（神奈川县横滨市港北区）</td>
+<td>指原莉乃<br>（1／150,570票）</td>
+<td>恋爱幸运饼干</td>
+<td><a href="https://www.bilibili.com/video/BV15C4y1p7tX">https://www.bilibili.com/video/BV15C4y1p7tX</a><br>富士台直播版 <a href="https://www.bilibili.com/video/BV1tY411A7Zf/">https://www.bilibili.com/video/BV1tY411A7Zf/</a></td>
 </tr>
 <tr>
 <td>第6届</td>
 <td>2014年</td>
+<td>AKB48第37张单曲选拔总选举<br>梦的现在地～对手在哪里？～</td>
+<td>味之素体育场<br>（东京都调布市）</td>
+<td>渡边麻友<br>（1／159,854票）</td>
+<td>心意告示牌</td>
+<td></td>
 </tr>
 <tr>
 <td>第7届</td>
 <td>2015年</td>
+<td>AKB48第41张单曲选拔总选举<br>～无法预测顺位，大波澜的一夜～</td>
+<td>福冈Yahuoku!巨蛋<br>（福冈县福冈市中央区）</td>
+<td>指原莉乃<br>（2／194,049票）</td>
+<td>Halloween Night</td>
+<td><a href="https://www.bilibili.com/video/BV1wt4y1S7PE">https://www.bilibili.com/video/BV1wt4y1S7PE</a></td>
 </tr>
 <tr>
 <td>第8届</td>
 <td>2016年</td>
+<td>AKB48第45张单曲选拔总选举<br>～我们该跟随着谁前进？～</td>
+<td>（新潟县新潟市中央区）</td>
+<td>指原莉乃<br>（3／243,011票）</td>
+<td>LOVE TRIP</td>
+<td></td>
 </tr>
 <tr>
 <td>第9届</td>
 <td>2017年</td>
+<td>AKB48第49张单曲选拔总选举<br>～先来战斗吧！故事由此开始～</td>
+<td>丰见城市立中央公民馆<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a><br>（冲绳县丰见城市）</td>
+<td>指原莉乃<br>（4／246,376票）</td>
+<td>#就是喜欢你</td>
+<td><a href="https://www.bilibili.com/video/BV1N7411F72c">https://www.bilibili.com/video/BV1N7411F72c</a></td>
 </tr>
 <tr>
 <td>第10届</td>
 <td>2018年</td>
+<td>AKB48第53张单曲世界选拔总选举<br>～谁是世界的Center?～</td>
+<td>名古屋巨蛋<br>（爱知县名古屋市东区）</td>
+<td>松井珠理奈<br>（1／194,453票）</td>
+<td>伤感列车</td>
+<td>上 <a href="https://www.bilibili.com/video/BV1z5411t7Jw/">https://www.bilibili.com/video/BV1z5411t7Jw/</a><br>下 <a href="https://www.bilibili.com/video/BV1z5411t7Jw?p=2">https://www.bilibili.com/video/BV1z5411t7Jw?p=2</a></td>
 </tr>
 </tbody>
 </table>
